@@ -18,3 +18,12 @@
 .marketplace-nav a{flex:none}
 #showcasePrice,.product-price{font-size:18px}
 @media(max-width:700px){.hero-actions{flex-wrap:wrap}.choices{flex-wrap:wrap}.choices button{padding:8px}.product-hero h1{overflow-wrap:anywhere}}
+
+.capture{margin:0}
+.capture img,.capture video,.capture-link{display:block}
+.capture-link{cursor:zoom-in}
+.capture-link span,.capture figcaption{font-size:14px;line-height:1.5}
+.capture-link span{display:inline-block;margin-top:10px;color:#80560a;font-weight:700}
+.capture-link:hover span{text-decoration:underline}
+.capture figcaption{margin-top:6px;color:#655a46}
+.hub-card .pending{aspect-ratio:1.6;min-height:0}

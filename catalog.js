@@ -41,8 +41,8 @@ window.onlyRustCatalog = [
     "id": "wild-horses",
     "name": "WildHorses",
     "version": "1.1.0",
-    "description": "A herd of horses moves across the Rust map.",
-    "detail": "The migration test confirmed the herd moved between locations. Full map coverage, taming and marker behaviour still need separate checks.",
+    "description": "A herd moves across the Rust map. The photo shows an earlier herd test.",
+    "detail": "The herd moved between locations in v1.1.0. The photo comes from an earlier test. Full map coverage, taming and marker behaviour still need separate checks.",
     "features": [
       "Herd movement",
       "Migration"
