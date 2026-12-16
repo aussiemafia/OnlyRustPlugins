@@ -1,7 +1,7 @@
 (() => {
 'use strict';
 const tested=window.onlyRustCatalog, archive=window.onlyRustArchive;
-const catalog=[...tested,...archive];
+const catalog=tested;
 const pool=()=>location.hash.split('/')[0]==='#archive'?archive:tested;
 const sections=['plugins','archive','forums','maps','assets','tools','collections','services','deals','purchases','support','wishlist'];
 const KEY='onlyrust-library-v1';
@@ -20,7 +20,7 @@ function openDialog(title,body){dialog.innerHTML='<button class="close" data-act
 function closeDialog(){dialog.close()}
 function storageNote(){return '<p class="local-note">Your wishlist, collections, and drafts are saved on this device. They are not shared with other visitors or synced to your account.</p>'}
 function actions(p){return `<div class="save-actions"><button data-wishlist="${p.id}" aria-pressed="${state.wishlist.includes(p.id)}">${state.wishlist.includes(p.id)?'♥ In wishlist':'♡ Wishlist'}</button><button data-action="choose-collection" data-id="${p.id}">＋ Collection</button></div>`}
-function card(p){return `<article class="hub-card"><a href="${p.id}.html">${window.pluginMedia(p)}</a><div class="hub-card-copy"><span class="eyebrow">${esc(p.category)} · ${esc(p.status)}</span><h2><a href="${p.id}.html">${esc(p.name)}</a></h2><p>${esc(p.description)}</p><div class="price-line"><span><strong>${p.status==='Tested'?'v'+p.version:'Unverified'}</strong></span><a class="plain-button" href="${p.id}.html">View details</a></div>${actions(p)}</div></article>`}
+function card(p){return `<article class="hub-card"><a href="${p.id}.html">${window.pluginMedia(p)}</a><div class="hub-card-copy"><span class="eyebrow">${esc(p.category)} · ${esc(p.status)}</span><h2><a href="${p.id}.html">${esc(p.name)}</a></h2><p>${esc(p.description)}</p><div class="price-line"><span><strong>${'v'+p.version}</strong></span><a class="plain-button" href="${p.id}.html">View details</a></div>${actions(p)}</div></article>`}
 function empty(title,text,link='marketplace.html#plugins',label='Browse plugins'){return `<div class="empty-panel"><h2>${esc(title)}</h2><p>${esc(text)}</p>${link?`<a class="button primary" href="${link}">${esc(label)}</a>`:''}</div>`}
 function heading(eyebrow,title,description,action=''){return `<div class="catalog-heading"><div><span class="eyebrow">${esc(eyebrow)}</span><h1>${esc(title)}</h1><p>${esc(description)}</p></div>${action}</div>`}
 function savedDraft(kind,product){const x=state.drafts[kind+':'+(product||'general')];return x&&typeof x==='object'?x:{}}
@@ -54,9 +54,9 @@ function renderHub(){
  const parts=location.hash.slice(1).split('/');const section=sections.includes(parts[0])?parts[0]:'plugins';const id=parts[1];activeNav(section);document.title=section[0].toUpperCase()+section.slice(1)+' — OnlyRust Plugins';
  if(section==='plugins'||section==='archive'){
  const dev=section==='archive';
- root.innerHTML=heading('PASSING RAY',dev?'Development archive':'Working plugins',
- dev?'Experimental, shelved and unverified projects. Titles are retained from the original collection.':'Confirmed server tests and gameplay notes.',
- '<a class="plain-button" href="'+(dev?'#plugins':'#archive')+'">'+(dev?'Working plugins':'Development archive')+'</a>')+
+ root.innerHTML=heading('PASSING RAY',dev?'Development archive':'All plugins',
+ dev?'A filtered view of field tests, prototypes and source records. All of these also appear in the full catalogue.':'All 50 builds, including prototypes and shelved projects. Search by title, command or version.',
+ '<a class="plain-button" href="'+(dev?'#plugins':'#archive')+'">'+(dev?'All plugins':'Development archive')+'</a>')+
  '<div class="hub-toolbar"><input class="hub-search" id="hubSearch" type="search" placeholder="Search records…" aria-label="Search records"><span>'+pool().length+' records</span></div><div class="hub-grid" id="catalogResults">'+pool().map(card).join('')+'</div><p id="catalogEmpty" hidden>No records match your search.</p>';
  }else if(['maps','assets','tools','services','deals'].includes(section)){
  const titles={maps:'Maps',assets:'Assets',tools:'Tools',services:'Services',deals:'Deals'};
@@ -73,7 +73,7 @@ function renderHub(){
  }else if(section==='forums'){
  root.innerHTML=heading('THE COMMUNITY','Forums','A home for creator conversations and server-owner questions.')+'<div class="forum-categories" aria-label="Forum categories">'+[['all','All topics'],['general','General'],['plugins','Plugins'],['help','Server help']].map(([id,name])=>`<button data-action="forum-category" data-category="${id}" aria-pressed="${forumCategory===id}">${name}</button>`).join('')+'</div>'+empty('Public forums are not open yet','Public topics and replies are not connected. You can prepare a private topic draft below. It will not be visible to other visitors.','', '')+draftForm('forum')+'<section class="draft-list" id="forumDrafts">'+draftsList('forum',forumCategory)+'</section>';
  }else if(section==='support'){
- root.innerHTML=heading('HELP & SUPPORT','How can we help?','Start with the plugin’s setup information, or prepare a support request.')+'<div class="help-grid">'+tested.map(p=>`<a class="help-card" href="${p.id}.html#support"><h2>${p.name}</h2><p>Open setup help and the support tab for this plugin.</p></a>`).join('')+'</div><div class="faq-list"><details><summary>Where are my downloads?</summary><p>Purchasing and protected downloads are not connected yet. The Purchases section explains current availability.</p><a class="plain-button" href="#purchases">Open Purchases</a></details><details><summary>How do I save a plugin?</summary><p>Use Wishlist to keep a favourite, or Collection to group plugins into a server setup. These are stored on this device.</p></details><details><summary>How do I sign in?</summary><p>Open Your account to sign in or create an account with your email address.</p><a class="plain-button" href="account.html">Open your account</a></details></div>'+draftForm('support');
+ root.innerHTML=heading('HELP & SUPPORT','How can we help?','Start with the plugin’s setup information, or prepare a support request.')+'<div class="help-grid">'+tested.map(p=>`<a class="help-card" href="${p.id}.html#support"><h2>${p.name}</h2><p>Open setup help and the support tab for this plugin.</p></a>`).join('')+'</div><div class="faq-list"><details><summary>Where are my downloads?</summary><p>Source downloads are restricted to the GitHub owner. Open a plugin record and sign in to GitHub to retrieve the file.</p><a class="plain-button" href="#purchases">Purchases</a></details><details><summary>How do I save a plugin?</summary><p>Use Wishlist to keep a favourite, or Collection to group plugins into a server setup. These are stored on this device.</p></details><details><summary>How do I sign in?</summary><p>Open Your account to sign in or create an account with your email address.</p><a class="plain-button" href="account.html">Open your account</a></details></div>'+draftForm('support');
  }
  refresh();
 }
@@ -101,7 +101,7 @@ document.addEventListener('submit',e=>{
  if(f.id==='nameCollection'){e.preventDefault();const name=f.elements.name.value.trim();if(!name){f.elements.name.setCustomValidity('Enter a collection name.');f.elements.name.reportValidity();f.elements.name.addEventListener('input',()=>f.elements.name.setCustomValidity(''),{once:true});return}if(change(x=>{const c=x.collections.find(c=>c.id===f.dataset.id);if(c)c.name=name;else x.collections.push({id:crypto.randomUUID(),name,items:[]})})){closeDialog();renderHub();toast('Collection saved on this device.')}}
  if(f.matches('.draft-form')){e.preventDefault();const key=f.dataset.draftKind+':'+f.dataset.draftProduct;const d=Object.fromEntries(new FormData(f));if(!d.title.trim()||!d.body.trim()){f.querySelector('.form-status').textContent='Enter a subject and a message before saving.';return}d.title=d.title.trim();d.body=d.body.trim();d.saved=new Date().toISOString();if(change(x=>x.drafts[key]=d)){f.querySelector('.form-status').textContent='Saved on this device. Not sent or published.';if($('#forumDrafts'))$('#forumDrafts').innerHTML=draftsList('forum',forumCategory);}}
 });
-document.addEventListener('input',e=>{if(e.target.id==='hubSearch'){const q=e.target.value.trim().toLowerCase();const items=pool().filter(p=>(p.name+' '+p.category+' '+p.description+' '+p.status).toLowerCase().replace(/\s/g,'').includes(q.replace(/\s/g,'')));$('#catalogResults').innerHTML=items.map(card).join('');$('#catalogEmpty').hidden=items.length>0;refresh()}});
+document.addEventListener('input',e=>{if(e.target.id==='hubSearch'){const q=e.target.value.trim().toLowerCase();const items=pool().filter(p=>window.matchPlugin(p,q));$('#catalogResults').innerHTML=items.map(card).join('');$('#catalogEmpty').hidden=items.length>0;refresh()}});
 document.addEventListener('keydown',e=>{const tab=e.target.closest('[data-product-tab]');if(!tab||!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();const tabs=[...document.querySelectorAll('[data-product-tab]')];let i=tabs.indexOf(tab);i=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length;selectProductTab(tabs[i].dataset.productTab,true);history.replaceState(null,'','#'+tabs[i].dataset.productTab)});
 window.addEventListener('hashchange',()=>{renderHub();selectProductTab(location.hash.slice(1));});
 window.addEventListener('storage',e=>{if(e.key===KEY){state=read();refresh();renderHub()}});
