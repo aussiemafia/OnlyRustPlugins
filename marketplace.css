@@ -4,3 +4,17 @@
 
 .filters,.catalog-bar{flex-wrap:wrap}.filters{justify-content:flex-start;gap:3px}.filters button{padding:10px 13px}.product-media img,.dialog-image img,.showcase-art img,.product-hero img,.hub-card img{opacity:1!important;filter:none!important}.product,.product-info,.hub-card-copy{display:flex;flex-direction:column}.product-info,.hub-card-copy,.product-info p,.hub-card-copy p{flex:1}.product-media{flex-shrink:0}.product h3,.product-hero h1{overflow-wrap:anywhere;text-wrap:balance}.product-hero h1{font-size:clamp(32px,4.5vw,64px)}.hub-card img{object-fit:cover}.product-hero img{object-fit:cover;height:auto}.product-category,.hub-card .eyebrow{color:#83590b}.product-media .badge{text-transform:uppercase}.hub-card-copy .plain-button{white-space:nowrap}@media(max-width:740px){.filters{justify-content:flex-start}.filters button{padding:9px}.catalog-bar .search{width:100%}}
 .hub-card{display:flex;flex-direction:column}.hub-card img{height:auto}.product,.hub-card,.product-hero>*{min-width:0}.product-info .price-line,.hub-card .price-line{flex-wrap:wrap}.product-hero h1,.product h3,.hub-card h2{overflow-wrap:anywhere}.product-hero img{border-radius:14px}@media(min-width:761px) and (max-width:1060px){.products,.hub-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#heroVisual{height:auto;min-height:0;aspect-ratio:auto}
+#heroVisual figure{margin:0;padding:10px;background:#252722;border-radius:18px;box-shadow:0 18px 40px #36270926}
+#heroVisual img{width:100%;display:block;border-radius:10px}
+#heroVisual figcaption{padding:14px 8px 6px;color:#fff2d8;letter-spacing:.07em;font-size:13px}
+.pending{display:grid;align-content:center;gap:10px;background:#252722;color:#edc381;padding:25px;min-height:190px;line-height:1.45;font-size:13px}
+.pending strong{color:white;font-size:22px}
+.product-hero img,.product-hero video,.hub-card img,.dialog-image img,.showcase-art img,.product-media img{object-fit:contain!important;background:#23251f;width:100%;transform:none!important}
+.product-hero video{max-width:100%}
+.art-wash{display:none}
+.product-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:9px;background:#f8f5ed}
+.product-panel h2{margin-top:18px}
+.marketplace-nav a{flex:none}
+#showcasePrice,.product-price{font-size:18px}
+@media(max-width:700px){.hero-actions{flex-wrap:wrap}.choices{flex-wrap:wrap}.choices button{padding:8px}.product-hero h1{overflow-wrap:anywhere}}
