@@ -1,0 +1,57 @@
+name: Verify and package private website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    if: github.event.repository.private
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Assemble website without repository history or development files
+        run: |
+          mkdir -p _site/assets
+          cp *.html *.css app.js catalog.js marketplace.js entrance.js shop-motion.js roadlights-showcase.mp4 _site/
+          cp assets/{logo,narnia,roadlights,wild-horses,guardian}.webp _site/assets/
+      - name: Verify catalogue and local links
+        working-directory: _site
+        run: |
+          for script in *.js; do node --check "$script"; done
+          node <<'JS'
+          const fs = require('node:fs')
+          global.window = {}
+          require('./catalog.js')
+          const live = window.onlyRustCatalog
+          const all = [...live, ...window.onlyRustArchive]
+          if (!live.length || new Set(all.map(p => p.id)).size !== all.length) throw Error('Invalid catalogue')
+          function check(path) {
+            if (!fs.statSync(path).size) throw Error('Empty file ' + path)
+          }
+          for (const p of all) {
+            check(p.id + '.html')
+            if (p.image) check('assets/' + p.image)
+          }
+          for (const file of fs.readdirSync('.').filter(f => f.endsWith('.html'))) {
+            const html = fs.readFileSync(file, 'utf8')
+            for (const [,url] of html.matchAll(/(?:src|href|poster)="([^"]+)"/g)) {
+              const path = url.split(/[?#]/)[0]
+              if (path && !path.includes(':')) check(decodeURIComponent(path))
+            }
+          }
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, 'Verified ' + live.length + ' working listings and ' + window.onlyRustArchive.length + ' development records. Download the artifact, extract the ZIP and open index.html. No public hosting is enabled by this workflow.')
+          JS
+      - name: Save private website for download
+        uses: actions/upload-artifact@v4
+        with:
+          name: OnlyRustPlugins-Private
+          path: _site/
+          if-no-files-found: error
+          retention-days: 14
