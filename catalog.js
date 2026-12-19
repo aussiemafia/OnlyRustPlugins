@@ -110,20 +110,23 @@ window.onlyRustCatalog = [
     "name": "Hover Sled",
     "category": "Vehicles",
     "status": "Field test",
-    "version": "0.1.4",
-    "description": "Turns a Christmas sled into a steerable hover vehicle and places sleds along roads.",
+    "version": "0.2.1",
+    "description": "Protected amphibious hover sleds with command-free pickup, deployment and exterior depots",
     "image": "hover-sled.webp",
     "alt": "Sled model reference",
     "file": "HoverSled.cs",
     "author": "Passing Ray",
     "num": "06",
     "tag": "Sled model reference",
-    "detail": "The server logged 20 roadside spawns. Steering, boost and water travel still need a recorded run on this build.",
+    "detail": "The v0.2.1 source targets protected amphibious sleds, command-free pickup/deployment and exterior depots. Earlier roadside spawns were logged; current depot replenishment, steering and water travel remain unverified.",
     "features": [
-      "Source v0.1.4",
-      "Passing Ray"
+      "Protected transport",
+      "Pickup and deployment",
+      "Exterior depots"
     ],
-    "search": "hoversled.test /hoversled No separate configuration options verified."
+    "search": "hoversled.status",
+    "commands": "hoversled.status",
+    "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
   {
     "id": "wild-flocks",
@@ -189,21 +192,24 @@ window.onlyRustCatalog = [
     "id": "storm-front",
     "name": "Storm Front",
     "category": "World",
-    "status": "Source only",
-    "version": "1.1.0",
-    "description": "Changes cloud cover, fog and wind as a weather front moves through the map. Players can check a rolling three-day forecast.",
+    "status": "Field test",
+    "version": "1.2.1",
+    "description": "Performance-limited native weather with spaced rainfall and a rolling three-day in-game forecast. No spawned effects or smoke grenades.",
     "image": "",
     "alt": "Storm Front",
     "file": "StormFront.cs",
     "author": "Passing Ray",
     "num": "10",
     "tag": "Three days ahead",
-    "detail": "An early mist experiment produced effect errors. This source uses native weather settings in place of spawned smoke.",
+    "detail": "The v1.2.1 archive uses limited native weather changes, spaced rainfall and a rolling three-day forecast without spawned effects. Earlier weather console activity was observed; the exact performance and forecast behaviour still need a live check.",
     "features": [
-      "Source v1.1.0",
-      "Passing Ray"
+      "Native weather",
+      "Rolling forecast",
+      "Performance-limited transitions"
     ],
-    "search": "/forecast stormfront.forecast stormfront.auto stormfront.alerts stormfront.transition stormfront.test stormfront.mist stormfront.whiteout stormfront.status stormfront.stop Automatic, Alerts, TransitionSeconds, WarningLeadGameHours, MinimumBulletinGapSeconds"
+    "search": "/forecast stormfront.forecast stormfront.auto stormfront.alerts stormfront.transition stormfront.test stormfront.mist stormfront.whiteout stormfront.status stormfront.stop",
+    "commands": "/forecast|stormfront.forecast|stormfront.auto|stormfront.alerts|stormfront.transition|stormfront.test|stormfront.mist|stormfront.whiteout|stormfront.status|stormfront.stop",
+    "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
   {
     "id": "santas-christmas-express",
@@ -229,8 +235,8 @@ window.onlyRustCatalog = [
     "id": "invasion",
     "name": "Invasion",
     "category": "Events",
-    "status": "Experimental",
-    "version": "1.0.13",
+    "status": "Field test",
+    "version": "1.0.14",
     "description": "A hostile flying encounter with flight sounds, attack warnings and a salvageable crash site.",
     "image": "",
     "alt": "Invasion",
@@ -238,32 +244,38 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "num": "12",
     "tag": "Contact from above",
-    "detail": "The crash audio build was used for sound experiments. A full encounter has yet to be confirmed.",
+    "detail": "The v1.0.14 package describes an independent hostile UFO boss with telegraphed attacks and crash salvage. Earlier event logs confirmed phases and four crash crates; the current build needs a separate complete encounter test.",
     "features": [
-      "Source v1.0.13",
-      "Passing Ray"
+      "UFO boss",
+      "Crash salvage",
+      "Native flight audio"
     ],
-    "search": "/invasion invasion Automatic, RespawnMinutes, BeamCount, RifleHitsToKill, BalanceRevision, MonumentPatrol, MonumentRadius, MonumentDwellSeconds"
+    "search": "/invasion invasion",
+    "commands": "/invasion|invasion",
+    "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
   {
     "id": "shadow-companions",
     "name": "Shadow Companions",
     "category": "Wildlife",
     "status": "Source only",
-    "version": "1.1.2",
-    "description": "Pairs players with wolves and creates outdoor panther guardians.",
+    "version": "1.1.4",
+    "description": "Peaceful outdoor panther, wolf and tiger companions with automatic raid and PvP stealth.",
     "image": "",
     "alt": "Shadow Companions",
     "file": "ShadowCompanions.cs",
     "author": "Passing Ray",
     "num": "13",
     "tag": "Out on patrol",
-    "detail": "The plugin tracks companion assignments and includes admin spawning and binding controls.",
+    "detail": "The v1.1.4 Raid Stealth revision adds automatic hiding near raids and PvP combat, so companion animals cannot easily reveal a defender. Previous animal companions were observed in play; stealth and reappearance require live testing.",
     "features": [
-      "Source v1.1.2",
-      "Passing Ray"
+      "Panther, wolf and tiger companions",
+      "Raid and PvP stealth",
+      "Safe outdoor return"
     ],
-    "search": "shadowcompanions.bind shadowcompanions.spawn /shadow shadowcompanions.status shadowcompanions.stop shadowcompanions.start shadowcompanions.give shadowcompanions.remove OwnerSteamId, Enabled, MaxWolfOwners, MaxGroundVehiclePace"
+    "search": "shadowcompanions.bind shadowcompanions.spawn /shadow shadowcompanions.status shadowcompanions.raidtest shadowcompanions.stop shadowcompanions.start shadowcompanions.give shadowcompanions.remove",
+    "commands": "shadowcompanions.bind|shadowcompanions.spawn|/shadow|shadowcompanions.status|shadowcompanions.raidtest|shadowcompanions.stop|shadowcompanions.start|shadowcompanions.give|shadowcompanions.remove",
+    "archive": "ShadowCompanions_v1.1.4_RaidStealth.zip"
   },
   {
     "id": "mobile-train-bases",
@@ -290,20 +302,23 @@ window.onlyRustCatalog = [
     "name": "Wolf Pack",
     "category": "Wildlife",
     "status": "Source only",
-    "version": "1.0.1",
-    "description": "Moves a pack of wolves between dens, with rest stops and regrouping along the way.",
+    "version": "1.0.2",
+    "description": "Peaceful mountain wolves with pack roaming, nighttime calls and occasional base visits.",
     "image": "",
     "alt": "Wolf Pack",
     "file": "WolfPack.cs",
     "author": "Passing Ray",
     "num": "15",
     "tag": "Between dens",
-    "detail": "Den placement and pack tests are separate controls. Peaceful behaviour and howling need live confirmation.",
+    "detail": "The v1.0.2 package describes peaceful mountain wolves, roaming, nighttime calls and occasional base visits. Individual companion and pack behaviour need separate checks.",
     "features": [
-      "Source v1.0.1",
-      "Passing Ray"
+      "Mountain wolf pack",
+      "Night calls",
+      "Base visits"
     ],
-    "search": "wolfpack.denadd wolfpack.den wolfpack.test wolfpack.start wolfpack.howl wolfpack.status wolfpack.clear No separate configuration options verified."
+    "search": "wolfpack.status wolfpack.spawn wolfpack.stop wolfpack.auto wolfpack.home wolfpack.howl wolfpack.soundtest wolfpack.visit /wolfpack",
+    "commands": "wolfpack.status|wolfpack.spawn|wolfpack.stop|wolfpack.auto|wolfpack.home|wolfpack.howl|wolfpack.soundtest|wolfpack.visit|/wolfpack",
+    "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
   {
     "id": "electric-bikes",
@@ -610,7 +625,7 @@ window.onlyRustCatalog = [
     "name": "Sound",
     "category": "Audio",
     "status": "Source only",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "An admin sound library for auditioning native Rust effects, combining sounds and saving selections.",
     "image": "",
     "alt": "Sound",
@@ -618,19 +633,22 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "num": "31",
     "tag": "Listening room",
-    "detail": "Search, list and paging commands help locate a sound before using it in another event.",
+    "detail": "The v1.0.1 hotfix is the latest saved build. The tool privately auditions native effects, saves choices and mixes sounds. Live Carbon compilation and playback remain to be checked.",
     "features": [
-      "Source v1.0.0",
-      "Passing Ray"
+      "Private sound audition",
+      "Native sound effects",
+      "Saved selections"
     ],
-    "search": "sound.help sound.find sound.all sound.list sound.next sound.prev sound.play sound.keep sound.reject sound.favorites sound.restore sound.mix sound.stop No separate configuration options verified."
+    "search": "sound.help sound.find sound.all sound.list sound.next sound.prev sound.play sound.keep sound.reject sound.favorites sound.restore sound.mix sound.stop",
+    "commands": "sound.help|sound.find|sound.all|sound.list|sound.next|sound.prev|sound.play|sound.keep|sound.reject|sound.favorites|sound.restore|sound.mix|sound.stop",
+    "archive": "AussieMafia_Lotto_Sound_Compile_Hotfix.zip"
   },
   {
     "id": "lotto",
     "name": "Lotto",
     "category": "Gameplay",
     "status": "Source only",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Runs a daily draw from first guesses in chat and holds prizes when a player has no inventory space.",
     "image": "",
     "alt": "Lotto",
@@ -638,12 +656,14 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "num": "32",
     "tag": "Daily draw",
-    "detail": "The source includes draw scheduling and saved prize handling. Delivery after reconnect needs a live check.",
+    "detail": "The v1.0.1 hotfix is the latest saved build. It is a free in-game daily lottery with persistent prize handling and the first chat guess counted. Compile and draw-cycle verification pending.",
     "features": [
-      "Source v1.0.0",
-      "Passing Ray"
+      "Free daily draw",
+      "Persistent prizes"
     ],
-    "search": "lotto.on lotto.off lotto.test lotto.draw lotto.cancel lotto.status DrawHourBrisbane, DrawMinuteBrisbane, EntrySeconds, DeliveryPollSeconds"
+    "search": "lotto.on lotto.off lotto.test lotto.draw lotto.cancel lotto.status",
+    "commands": "lotto.on|lotto.off|lotto.test|lotto.draw|lotto.cancel|lotto.status",
+    "archive": "AussieMafia_Lotto_Sound_Compile_Hotfix.zip"
   },
   {
     "id": "apartment-homes",
@@ -1004,6 +1024,372 @@ window.onlyRustCatalog = [
       "Passing Ray"
     ],
     "search": "/glowjungle Enabled, ActivationRadius, RemovalRadius, UpdateIntervalSeconds, MaxActiveTreeLights, IgnoreSaplings, GlowColor, GlowScale"
+  },
+  {
+    "id": "aussie-mafia-homes",
+    "name": "Aussie Mafia Homes",
+    "category": "Gameplay",
+    "status": "Field test",
+    "version": "0.1.2",
+    "description": "Free community apartments with private welcome and home lookup.",
+    "image": "",
+    "alt": "Aussie Mafia Homes",
+    "file": "AussieMafiaHomes.cs",
+    "author": "Aussie Mafia",
+    "num": "51",
+    "tag": "A home for every survivor",
+    "detail": "The v0.1.2 build loaded and discovered 62 native rooms in one building on 19 December. Eviction-delay protection was reported active. Actual room allocation, keys, terminal rent, signs and persistence still need an end-to-end player test. The goal is a home with no player payment or obligation; the native rent mechanism still requires validation.",
+    "features": [
+      "Private /apartment and /apartments lookup",
+      "Native apartment ownership",
+      "Free housing goal"
+    ],
+    "search": "/apartment /apartments homes.status homes.probe",
+    "commands": "/apartment|/apartments|homes.status|homes.probe",
+    "archive": "AussieMafiaHomes.zip"
+  },
+  {
+    "id": "skyhome",
+    "name": "SkyHome Mark II",
+    "category": "Vehicles",
+    "status": "Experimental",
+    "version": "0.2.6",
+    "description": "A private saucer-shaped flying residence built from Rust entities.",
+    "image": "",
+    "alt": "SkyHome Mark II",
+    "file": "SkyHome.cs",
+    "author": "Passing Ray",
+    "num": "52",
+    "tag": "A home in the sky",
+    "detail": "The 0.2.6 package is the latest archived iteration. Marcus reported a spawned saucer, but missing ladder hatches and a nonfunctional pilot seat in the development run. A dedicated pilot chair, working interior access, banking and passenger safety remain the next tests.",
+    "features": [
+      "Whole-craft banking prototype",
+      "Interior and pilot controls",
+      "Private flight test"
+    ],
+    "search": "skyhome.spawn skyhome.sync skyhome.lights skyhome.access skyhome.skin skyhome.status skyhome.board skyhome.exit skyhome.remove skyhome.pilot skyhome.roof skyhome.turn skyhome.bank skyhome.park skyhome.hold skyhome.abduct skyhome.beamtest skyhome.release skyhome.leave",
+    "commands": "skyhome.spawn|skyhome.sync|skyhome.lights|skyhome.access|skyhome.skin|skyhome.status|skyhome.board|skyhome.exit|skyhome.remove|skyhome.pilot|skyhome.roof|skyhome.turn|skyhome.bank|skyhome.park|skyhome.hold|skyhome.abduct|skyhome.beamtest|skyhome.release|skyhome.leave",
+    "archive": "SkyHome_MarkII_v0.2.6.zip"
+  },
+  {
+    "id": "first-contact",
+    "name": "First Contact",
+    "category": "Events",
+    "status": "Experimental",
+    "version": "0.9.4",
+    "description": "A living spherical habitat, promenade and experimental transport experience.",
+    "image": "",
+    "alt": "First Contact",
+    "file": "FirstContact.cs",
+    "author": "Passing Ray",
+    "num": "53",
+    "tag": "Beyond the island",
+    "detail": "The archived 0.9.4 room-recovery build deliberately disables the full ship and limits testing to a small admin room. Earlier docking and observation-lounge work explored passenger journeys, interior visibility and safe return; ship readiness and visitor flight remain unconfirmed.",
+    "features": [
+      "Observation lounge and docking",
+      "Companion orbs",
+      "Passenger shuttle prototype"
+    ],
+    "search": "/firstcontact status /firstcontact test /firstcontact visit /firstcontact routes /firstcontact stop /abduct /firstcontact",
+    "commands": "/firstcontact status|/firstcontact test|/firstcontact visit|/firstcontact routes|/firstcontact stop|/abduct|/firstcontact",
+    "archive": "FirstContact_v0.9.4_Room_Recovery.zip"
+  },
+  {
+    "id": "aussie-mafia-gates",
+    "name": "Aussie Mafia Gates",
+    "category": "World",
+    "status": "Experimental",
+    "version": "1.0.0",
+    "description": "Physical gateways between the PvE and PvP servers.",
+    "image": "",
+    "alt": "Aussie Mafia Gates",
+    "file": "AussieMafiaGates.cs",
+    "author": "Aussie Mafia",
+    "num": "54",
+    "tag": "One community, many worlds",
+    "detail": "The source builds gateways at Outpost and Bandit Camp where present and attempts matched arrivals using a private server link. Both servers must be tested together. Cross-server inventory continuity, anti-duplication and raid escape rules are a future design, not a confirmed feature.",
+    "features": [
+      "Physical doorway travel",
+      "Matched monument arrivals",
+      "Private server link"
+    ],
+    "search": "mafiagates.status",
+    "commands": "mafiagates.status",
+    "archive": "AussieMafiaGates.zip"
+  },
+  {
+    "id": "aussie-mafia-prefab-converter",
+    "name": "Aussie Mafia Prefab Converter",
+    "category": "World",
+    "status": "Experimental",
+    "version": "0.1.1",
+    "description": "Audits legacy RustEdit prefab files and exports compatible CopyPaste candidates.",
+    "image": "",
+    "alt": "Aussie Mafia Prefab Converter",
+    "file": "AussieMafiaPrefabConverter.cs",
+    "author": "Aussie Mafia",
+    "num": "55",
+    "tag": "From design to world",
+    "detail": "Reads saved transforms and resolves asset IDs against the live server. Full export is withheld unless every object has a supported adapter; partial export is explicitly labelled. This is not a full map converter or a live spawning tool.",
+    "features": [
+      "Legacy v1 prefab parsing",
+      "Compatibility report",
+      "Explicit partial export"
+    ],
+    "search": "prefab.list prefab.convert <file> prefab.convert <file> partial prefab.convert",
+    "commands": "prefab.list|prefab.convert <file>|prefab.convert <file> partial|prefab.convert",
+    "archive": "AussieMafiaPrefabConverter_v0.1.1.zip"
+  },
+  {
+    "id": "prefab-audit",
+    "name": "Prefab Audit",
+    "category": "Admin",
+    "status": "Source only",
+    "version": "1.0.0",
+    "description": "A read-only prefab compatibility scanner for server owners.",
+    "image": "",
+    "alt": "Prefab Audit",
+    "file": "PrefabAudit.cs",
+    "author": "Aussie Mafia",
+    "num": "56",
+    "tag": "Check before placing",
+    "detail": "The audit package screens 435 unique IDs across 13 example designs. Resolution and unit scale indicate candidates, not successful placement, rendering or collision. No purchased designs or their geometry are published here.",
+    "features": [
+      "Read-only asset registry checks",
+      "Transform compatibility",
+      "Local report"
+    ],
+    "search": "prefabaudit.scan",
+    "commands": "prefabaudit.scan",
+    "archive": "AussieMafiaPrefabAudit.zip"
+  },
+  {
+    "id": "aussie-mafia-billboard",
+    "name": "Aussie Mafia Billboard",
+    "category": "World",
+    "status": "Experimental",
+    "version": "0.1.0",
+    "description": "A temporary two-sided billboard for the Frostland and Badlands server identity.",
+    "image": "",
+    "alt": "Aussie Mafia Billboard",
+    "file": "AussieMafiaBillboard.cs",
+    "author": "Aussie Mafia",
+    "num": "57",
+    "tag": "Two worlds, one sign",
+    "detail": "The prototype uses existing server artwork on two native sign faces. It is a temporary test stand rather than a reconstruction of a purchased model; placement and image replication still need a live check.",
+    "features": [
+      "Two faces",
+      "Temporary test stand",
+      "Removal and audit controls"
+    ],
+    "search": "billboard.test billboard.remove billboard.status billboard.audit",
+    "commands": "billboard.test|billboard.remove|billboard.status|billboard.audit",
+    "archive": "AussieMafiaBillboard.zip"
+  },
+  {
+    "id": "copy-paste-browser",
+    "name": "CopyPaste Browser",
+    "category": "Admin",
+    "status": "Field test",
+    "version": "1.0.3",
+    "description": "An in-game visual browser for saved CopyPaste structures.",
+    "image": "",
+    "alt": "CopyPaste Browser",
+    "file": "CopyPasteBrowser.cs",
+    "author": "Aussie Mafia",
+    "num": "58",
+    "tag": "A library of builds",
+    "detail": "The user reported a working earlier catalogue and a mouse-recenter issue. The v1.0.3 package indexes saved structures, offers size/search filters and geometric previews. Previews are approximations, not original Rust meshes or skins. Keep player layouts private.",
+    "features": [
+      "Search and size filters",
+      "Preview and backup",
+      "Existing CopyPaste integration"
+    ],
+    "search": "/bases /bases <search> /basegallery basegallery.rescan basegallery.search basegallery.ui",
+    "commands": "/bases|/bases <search>|/basegallery|basegallery.rescan|basegallery.search|basegallery.ui",
+    "archive": "CopyPasteBrowser_v1.0.3.zip"
+  },
+  {
+    "id": "frostland-survival",
+    "name": "Frostland Survival",
+    "category": "Gameplay",
+    "status": "Source only",
+    "version": "1.0.0",
+    "description": "A one-time starter kit for a new survivor without stripping their inventory.",
+    "image": "",
+    "alt": "Frostland Survival",
+    "file": "FrostlandSurvival.cs",
+    "author": "Aussie Mafia",
+    "num": "59",
+    "tag": "A first chance",
+    "detail": "The source schedules its check on connection and respawn, with a one-time grant intended to avoid repeated kits. Live persistence and inventory overflow behaviour still need testing. No player command is registered.",
+    "features": [
+      "Automatic one-time kit",
+      "Preserve inventory"
+    ],
+    "search": "",
+    "commands": "",
+    "archive": "FrostlandSurvival.zip"
+  },
+  {
+    "id": "max-control",
+    "name": "Max Control",
+    "category": "Admin",
+    "status": "Source only",
+    "version": "1.0.1",
+    "description": "A private admin-only visual command centre for the living-world plugins.",
+    "image": "",
+    "alt": "Max Control",
+    "file": "MaxControl.cs",
+    "author": "Passing Ray",
+    "num": "60",
+    "tag": "The control room",
+    "detail": "The v1.0.1 package routes commands privately, presents controls for loaded modules and offers confirmations for high-impact actions. Each participating plugin still enforces its own requirements; verify the exact loaded versions.",
+    "features": [
+      "/max control hub",
+      "/ore mining screen",
+      "Private routing"
+    ],
+    "search": "/max /ore /max home maxcontrol.ui",
+    "commands": "/max|/ore|/max home|maxcontrol.ui",
+    "archive": "MaxControl_v1.0.1.zip"
+  },
+  {
+    "id": "mining-director",
+    "name": "Mining Director",
+    "category": "Admin",
+    "status": "Experimental",
+    "version": "1.0.1",
+    "description": "Admin-run native quarry and excavator events with protected fuel and timed announcements.",
+    "image": "",
+    "alt": "Mining Director",
+    "file": "MiningDirector.cs",
+    "author": "Passing Ray",
+    "num": "61",
+    "tag": "Mining made manageable",
+    "detail": "Designed to run monument mining events without exposing the protected fuel reserve. Source revision 1.0.1 is archived following a compile issue in the earlier build; live fuel protection and event timing need verification.",
+    "features": [
+      "Native mining events",
+      "Protected fuel",
+      "Timed controls"
+    ],
+    "search": "/excavator /exgov /quarry /mining mining.excavator mining.quarry mining.control",
+    "commands": "/excavator|/exgov|/quarry|/mining|mining.excavator|mining.quarry|mining.control",
+    "archive": "MiningDirector_v1.0.1.zip"
+  },
+  {
+    "id": "command-guard",
+    "name": "Command Guard",
+    "category": "Admin",
+    "status": "Source only",
+    "version": "1.1.0",
+    "description": "Protects admins from accidentally posting console commands into chat.",
+    "image": "",
+    "alt": "Command Guard",
+    "file": "CommandGuard.cs",
+    "author": "Passing Ray",
+    "num": "62",
+    "tag": "Keep commands private",
+    "detail": "The 1.1.0 revision adds native interception plus framework hooks. It aims to block accidental commands instead of executing them. Verify native interception is active; framework changes or custom chat relays may bypass it.",
+    "features": [
+      "Private warning",
+      "Native interception check",
+      "Admin console controls"
+    ],
+    "search": "commandguard.status commandguard.on commandguard.off commandguard.test",
+    "commands": "commandguard.status|commandguard.on|commandguard.off|commandguard.test",
+    "archive": "CommandGuard_v1.1.0.zip"
+  },
+  {
+    "id": "brad",
+    "name": "Brad",
+    "category": "Events",
+    "status": "Experimental",
+    "version": "0.3.0",
+    "description": "A cinematic sound-led encounter at Launch Site leading toward native Bradley salvage.",
+    "image": "",
+    "alt": "Brad",
+    "file": "Brad.cs",
+    "author": "Passing Ray",
+    "num": "63",
+    "tag": "The make-believe battle",
+    "detail": "Successor to the BradleyAmbush prototypes. Staged audio cues simulate a battle without fake player deaths or simulated combat damage; the final real encounter and loot need live verification. The automatic schedule should not overlap the earlier plugin.",
+    "features": [
+      "Sound-led event",
+      "Native encounter finale",
+      "Admin preview and test"
+    ],
+    "search": "brad.soundtest brad.flighttest brad.flight brad.preview brad.test brad.status brad.stop brad.auto",
+    "commands": "brad.soundtest|brad.flighttest|brad.flight|brad.preview|brad.test|brad.status|brad.stop|brad.auto",
+    "archive": "Brad_v0.3.0.zip"
+  },
+  {
+    "id": "world-journey",
+    "name": "World Journey",
+    "category": "Events",
+    "status": "Source only",
+    "version": "0.1.0",
+    "description": "An opt-in cinematic event director with conservative scheduling.",
+    "image": "",
+    "alt": "World Journey",
+    "file": "WorldJourney.cs",
+    "author": "Passing Ray",
+    "num": "64",
+    "tag": "A living island",
+    "detail": "An early foundation for coordinating world experiences. The reviewed source registers start, stop and status controls; no combined world or event sequence has been verified.",
+    "features": [
+      "Opt-in event director",
+      "Start and stop controls"
+    ],
+    "search": "worldjourney.start worldjourney.stop worldjourney.status",
+    "commands": "worldjourney.start|worldjourney.stop|worldjourney.status",
+    "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
+  },
+  {
+    "id": "pvp",
+    "name": "PVP (adaptation)",
+    "category": "Arena",
+    "status": "Field test",
+    "version": "1.0.24",
+    "description": "A Gun Game event adaptation with server-side controls and arena management.",
+    "image": "",
+    "alt": "PVP (adaptation)",
+    "file": "PVP.cs",
+    "author": "imthenewguy (original), PVP adaptation",
+    "num": "65",
+    "tag": "A battle arena",
+    "detail": "The server log on 19 December shows PVP saving player data and despawning arena entities. v1.0.24 is the latest archived package, but that precise version and the complete normal match cycle are not confirmed by those logs. Original Gun Game credited to imthenewguy; this is an adaptation, not an original plugin claim.",
+    "features": [
+      "Arena start and stop",
+      "Player data",
+      "Original author credited"
+    ],
+    "search": "/ggcopyclothing /ggcopyclothingleader /ggstart pvp.start pvp.stop ggstart /ggend ggend /ggsetcentrepoint ggresetscoreboard /ggclearoldentities ggclearoldentities closeggscoremenu /ggpoints gg.fixspawns",
+    "commands": "/ggcopyclothing|/ggcopyclothingleader|/ggstart|pvp.start|pvp.stop|ggstart|/ggend|ggend|/ggsetcentrepoint|ggresetscoreboard|/ggclearoldentities|ggclearoldentities|closeggscoremenu|/ggpoints|gg.fixspawns",
+    "archive": "PVP-v1.0.24.zip"
+  },
+  {
+    "id": "badlands-welcome-controller",
+    "name": "Badlands Welcome Controller (adaptation)",
+    "category": "Gameplay",
+    "status": "Source only",
+    "version": "2.3.1",
+    "description": "A themed welcome-panel adaptation for Aussie Thunder PvE.",
+    "image": "",
+    "alt": "Badlands Welcome Controller (adaptation)",
+    "file": "WelcomeController.cs",
+    "author": "Amino / Shady14u",
+    "num": "66",
+    "tag": "Welcome to Badlands",
+    "detail": "The v2.3.1 archive is a Badlands Christmas-themed adaptation of WelcomeController, originally by Amino / Shady14u. The visual design and server information are customized for the PvE world; current rendering and command flow still require testing.",
+    "features": [
+      "Badlands theme",
+      "Welcome and editor controls",
+      "Original authors credited"
+    ],
+    "search": "wc_main wc_editor wc_banner.status /welcomeedit /welcomethemes",
+    "commands": "wc_main|wc_editor|wc_banner.status|/welcomeedit|/welcomethemes",
+    "archive": "AussieThunder_Badlands_WelcomeController_v2.3.1.zip"
   }
 ];
 window.onlyRustArchive = window.onlyRustCatalog.filter(p=>p.status!=="Tested");

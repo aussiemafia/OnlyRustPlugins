@@ -2,6 +2,7 @@
 'use strict';
 const tested=window.onlyRustCatalog, archive=window.onlyRustArchive;
 const catalog=tested;
+ document.querySelectorAll('.breadcrumb').forEach(a=>{if(/All \d+ plugins/.test(a.textContent))a.textContent='← All plugins';});
 const pool=()=>location.hash.split('/')[0]==='#archive'?archive:tested;
 const sections=['plugins','archive','forums','maps','assets','tools','collections','services','deals','purchases','support','wishlist'];
 const KEY='onlyrust-library-v1';
@@ -55,7 +56,7 @@ function renderHub(){
  if(section==='plugins'||section==='archive'){
  const dev=section==='archive';
  root.innerHTML=heading('PASSING RAY',dev?'Development archive':'All plugins',
- dev?'A filtered view of field tests, prototypes and source records. All of these also appear in the full catalogue.':'All 50 builds, including prototypes and shelved projects. Search by title, command or version.',
+ dev?'A filtered view of field tests, prototypes and source records. All of these also appear in the full catalogue.':'All 66 builds, including prototypes and shelved projects. Search by title, command or version.',
  '<a class="plain-button" href="'+(dev?'#plugins':'#archive')+'">'+(dev?'All plugins':'Development archive')+'</a>')+
  '<div class="hub-toolbar"><input class="hub-search" id="hubSearch" type="search" placeholder="Search records…" aria-label="Search records"><span>'+pool().length+' records</span></div><div class="hub-grid" id="catalogResults">'+pool().map(card).join('')+'</div><p id="catalogEmpty" hidden>No records match your search.</p>';
  }else if(['maps','assets','tools','services','deals'].includes(section)){
@@ -73,7 +74,7 @@ function renderHub(){
  }else if(section==='forums'){
  root.innerHTML=heading('THE COMMUNITY','Forums','A home for creator conversations and server-owner questions.')+'<div class="forum-categories" aria-label="Forum categories">'+[['all','All topics'],['general','General'],['plugins','Plugins'],['help','Server help']].map(([id,name])=>`<button data-action="forum-category" data-category="${id}" aria-pressed="${forumCategory===id}">${name}</button>`).join('')+'</div>'+empty('Public forums are not open yet','Public topics and replies are not connected. You can prepare a private topic draft below. It will not be visible to other visitors.','', '')+draftForm('forum')+'<section class="draft-list" id="forumDrafts">'+draftsList('forum',forumCategory)+'</section>';
  }else if(section==='support'){
- root.innerHTML=heading('HELP & SUPPORT','How can we help?','Start with the plugin’s setup information, or prepare a support request.')+'<div class="help-grid">'+tested.map(p=>`<a class="help-card" href="${p.id}.html#support"><h2>${p.name}</h2><p>Open setup help and the support tab for this plugin.</p></a>`).join('')+'</div><div class="faq-list"><details><summary>Where are my downloads?</summary><p>Source downloads are restricted to the GitHub owner. Open a plugin record and sign in to GitHub to retrieve the file.</p><a class="plain-button" href="#purchases">Purchases</a></details><details><summary>How do I save a plugin?</summary><p>Use Wishlist to keep a favourite, or Collection to group plugins into a server setup. These are stored on this device.</p></details><details><summary>How do I sign in?</summary><p>Open Your account to sign in or create an account with your email address.</p><a class="plain-button" href="account.html">Open your account</a></details></div>'+draftForm('support');
+ root.innerHTML=heading('HELP & SUPPORT','How can we help?','Start with the plugin’s setup information, or prepare a support request.')+'<div class="help-grid">'+tested.map(p=>`<a class="help-card" href="${p.id}.html#support"><h2>${p.name}</h2><p>Open setup help and the support tab for this plugin.</p></a>`).join('')+'</div><div class="faq-list"><details><summary>Where are my downloads?</summary><p>Source is private. Older records may include an owner-only GitHub link; newer records identify the saved package and its source availability.</p><a class="plain-button" href="#purchases">Purchases</a></details><details><summary>How do I save a plugin?</summary><p>Use Wishlist to keep a favourite, or Collection to group plugins into a server setup. These are stored on this device.</p></details><details><summary>How do I sign in?</summary><p>Open Your account to sign in or create an account with your email address.</p><a class="plain-button" href="account.html">Open your account</a></details></div>'+draftForm('support');
  }
  refresh();
 }
