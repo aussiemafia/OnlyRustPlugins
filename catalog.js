@@ -19,7 +19,8 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "file": "Narnia.cs",
     "num": "01",
-    "tag": "Polar bear in the snow"
+    "tag": "Polar bear in the snow",
+    "search": " "
   },
   {
     "id": "wild-horses",
@@ -32,7 +33,7 @@ window.onlyRustCatalog = [
       "Migration"
     ],
     "config": "No separate configuration file. Admin controls include automatic spawning, grazing, the map marker and roaming.",
-    "commands": "test [1-12]|status|stop|resume|clear|roam|auto|graze|marker|gallop|tame|saddlecheck|debug",
+    "commands": "wildhorses.test 4|wildhorses.status|wildhorses.marker|wildhorses.gallop|wildhorses.tame|wildhorses.stop|wildhorses.resume|wildhorses.clear|wildhorses.roam|wildhorses.auto|wildhorses.graze|wildhorses.saddlecheck|wildhorses.debug",
     "proof": "15 Dec 2026 · Herd Migration Edition. Movement confirmed by the server owner. Photo from an earlier herd test (01:33:04 at 03:44), not a v1.1.0 capture.",
     "alt": "On the move",
     "category": "Wildlife",
@@ -41,7 +42,8 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "file": "WildHorses.cs",
     "num": "02",
-    "tag": "On the move"
+    "tag": "On the move",
+    "search": " wildhorses.test 4 wildhorses.status wildhorses.marker wildhorses.gallop wildhorses.tame wildhorses.stop wildhorses.resume wildhorses.clear wildhorses.roam wildhorses.auto wildhorses.graze wildhorses.saddlecheck wildhorses.debug"
   },
   {
     "id": "roadlights",
@@ -63,7 +65,8 @@ window.onlyRustCatalog = [
     "author": "Passing Ray",
     "file": "RoadLights.cs",
     "num": "03",
-    "tag": "The road after dark"
+    "tag": "The road after dark",
+    "search": " "
   },
   {
     "id": "drone-show",
@@ -83,7 +86,8 @@ window.onlyRustCatalog = [
       "Source v0.1.16",
       "Passing Ray"
     ],
-    "search": "/dome /droneshow droneshow.stop droneshow.status No separate configuration options verified."
+    "search": "/dome /droneshow droneshow.stop droneshow.status No separate configuration options verified. /dome /droneshow droneshow.stop droneshow.status",
+    "commands": "/dome|/droneshow|droneshow.stop|droneshow.status"
   },
   {
     "id": "mothership",
@@ -103,7 +107,8 @@ window.onlyRustCatalog = [
       "Source v1.0.2",
       "Passing Ray"
     ],
-    "search": "/mothership No separate configuration options verified."
+    "search": "/mothership No separate configuration options verified. /mothership",
+    "commands": "/mothership"
   },
   {
     "id": "hover-sled",
@@ -124,7 +129,7 @@ window.onlyRustCatalog = [
       "Pickup and deployment",
       "Exterior depots"
     ],
-    "search": "hoversled.status",
+    "search": "hoversled.status hoversled.status",
     "commands": "hoversled.status",
     "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
@@ -146,7 +151,8 @@ window.onlyRustCatalog = [
       "Source v1.0.2",
       "Passing Ray"
     ],
-    "search": "wildflocks.test wildflocks.horses wildflocks.start wildflocks.stop wildflocks.clear wildflocks.status wildflocks.debug AutomaticFlocks, StandingOnly, WakeDelaySeconds, AutomaticFlockCount, MinimumFlockSize, MaximumFlockSize, MaximumAnimals, LambFraction"
+    "search": "wildflocks.test wildflocks.horses wildflocks.start wildflocks.stop wildflocks.clear wildflocks.status wildflocks.debug AutomaticFlocks, StandingOnly, WakeDelaySeconds, AutomaticFlockCount, MinimumFlockSize, MaximumFlockSize, MaximumAnimals, LambFraction wildflocks.test wildflocks.horses wildflocks.start wildflocks.stop wildflocks.clear wildflocks.status wildflocks.debug",
+    "commands": "wildflocks.test|wildflocks.horses|wildflocks.start|wildflocks.stop|wildflocks.clear|wildflocks.status|wildflocks.debug"
   },
   {
     "id": "uap-orbs",
@@ -166,7 +172,8 @@ window.onlyRustCatalog = [
       "Source v0.1.19",
       "Passing Ray"
     ],
-    "search": "uaporbs.test uaporbs.shell uaporbs.stop uaporbs.light /abduct /uap No separate configuration options verified."
+    "search": "uaporbs.test uaporbs.shell uaporbs.stop uaporbs.light /abduct /uap No separate configuration options verified. uaporbs.test uaporbs.shell uaporbs.stop uaporbs.light /abduct /uap",
+    "commands": "uaporbs.test|uaporbs.shell|uaporbs.stop|uaporbs.light|/abduct|/uap"
   },
   {
     "id": "enchanted-mushrooms",
@@ -186,7 +193,8 @@ window.onlyRustCatalog = [
       "Source v0.4.0",
       "Passing Ray"
     ],
-    "search": "/mushglow No separate configuration options verified."
+    "search": "/mushglow No separate configuration options verified. /mushglow",
+    "commands": "/mushglow"
   },
   {
     "id": "storm-front",
@@ -207,7 +215,7 @@ window.onlyRustCatalog = [
       "Rolling forecast",
       "Performance-limited transitions"
     ],
-    "search": "/forecast stormfront.forecast stormfront.auto stormfront.alerts stormfront.transition stormfront.test stormfront.mist stormfront.whiteout stormfront.status stormfront.stop",
+    "search": "/forecast stormfront.forecast stormfront.auto stormfront.alerts stormfront.transition stormfront.test stormfront.mist stormfront.whiteout stormfront.status stormfront.stop /forecast stormfront.forecast stormfront.auto stormfront.alerts stormfront.transition stormfront.test stormfront.mist stormfront.whiteout stormfront.status stormfront.stop",
     "commands": "/forecast|stormfront.forecast|stormfront.auto|stormfront.alerts|stormfront.transition|stormfront.test|stormfront.mist|stormfront.whiteout|stormfront.status|stormfront.stop",
     "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
@@ -229,7 +237,8 @@ window.onlyRustCatalog = [
       "Source v0.2.7",
       "Passing Ray"
     ],
-    "search": "santa.airfield santa.airfield.high santa.airfield.higher santa.airfield.cancel santa.test santa.start santa.stop Automatic, IntervalSeconds, ActivityWindowSeconds, PlayerCooldownSeconds, Speed, AirfieldLandingOffset, HeightAboveTerrain, ApproachDistance"
+    "search": "santa.airfield santa.airfield.high santa.airfield.higher santa.airfield.cancel santa.test santa.start santa.stop Automatic, IntervalSeconds, ActivityWindowSeconds, PlayerCooldownSeconds, Speed, AirfieldLandingOffset, HeightAboveTerrain, ApproachDistance santa.airfield santa.airfield.high santa.airfield.higher santa.airfield.cancel santa.test santa.start santa.stop",
+    "commands": "santa.airfield|santa.airfield.high|santa.airfield.higher|santa.airfield.cancel|santa.test|santa.start|santa.stop"
   },
   {
     "id": "invasion",
@@ -250,7 +259,7 @@ window.onlyRustCatalog = [
       "Crash salvage",
       "Native flight audio"
     ],
-    "search": "/invasion invasion",
+    "search": "/invasion invasion /invasion invasion",
     "commands": "/invasion|invasion",
     "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
@@ -273,7 +282,7 @@ window.onlyRustCatalog = [
       "Raid and PvP stealth",
       "Safe outdoor return"
     ],
-    "search": "shadowcompanions.bind shadowcompanions.spawn /shadow shadowcompanions.status shadowcompanions.raidtest shadowcompanions.stop shadowcompanions.start shadowcompanions.give shadowcompanions.remove",
+    "search": "shadowcompanions.bind shadowcompanions.spawn /shadow shadowcompanions.status shadowcompanions.raidtest shadowcompanions.stop shadowcompanions.start shadowcompanions.give shadowcompanions.remove shadowcompanions.bind shadowcompanions.spawn /shadow shadowcompanions.status shadowcompanions.raidtest shadowcompanions.stop shadowcompanions.start shadowcompanions.give shadowcompanions.remove",
     "commands": "shadowcompanions.bind|shadowcompanions.spawn|/shadow|shadowcompanions.status|shadowcompanions.raidtest|shadowcompanions.stop|shadowcompanions.start|shadowcompanions.give|shadowcompanions.remove",
     "archive": "ShadowCompanions_v1.1.4_RaidStealth.zip"
   },
@@ -295,7 +304,8 @@ window.onlyRustCatalog = [
       "Source v0.2.7",
       "Passing Ray"
     ],
-    "search": "/mtbdiagnose /mtbclear mtb.status No separate configuration options verified."
+    "search": "/mtbdiagnose /mtbclear mtb.status No separate configuration options verified. /mtbdiagnose /mtbclear mtb.status",
+    "commands": "/mtbdiagnose|/mtbclear|mtb.status"
   },
   {
     "id": "wolf-pack",
@@ -316,7 +326,7 @@ window.onlyRustCatalog = [
       "Night calls",
       "Base visits"
     ],
-    "search": "wolfpack.status wolfpack.spawn wolfpack.stop wolfpack.auto wolfpack.home wolfpack.howl wolfpack.soundtest wolfpack.visit /wolfpack",
+    "search": "wolfpack.status wolfpack.spawn wolfpack.stop wolfpack.auto wolfpack.home wolfpack.howl wolfpack.soundtest wolfpack.visit /wolfpack wolfpack.status wolfpack.spawn wolfpack.stop wolfpack.auto wolfpack.home wolfpack.howl wolfpack.soundtest wolfpack.visit /wolfpack",
     "commands": "wolfpack.status|wolfpack.spawn|wolfpack.stop|wolfpack.auto|wolfpack.home|wolfpack.howl|wolfpack.soundtest|wolfpack.visit|/wolfpack",
     "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
@@ -338,7 +348,8 @@ window.onlyRustCatalog = [
       "Source v1.0.3",
       "Passing Ray"
     ],
-    "search": "/ebikes No separate configuration options verified."
+    "search": "/ebikes No separate configuration options verified. /ebikes",
+    "commands": "/ebikes"
   },
   {
     "id": "wild-birds",
@@ -358,7 +369,8 @@ window.onlyRustCatalog = [
       "Source v0.1.1",
       "Passing Ray"
     ],
-    "search": "wildbirds.visit wildbirds.test wildbirds.status wildbirds.stop wildbirds.auto wildbirds.inspect Automatic, VisitMinutes, BetweenVisitsMinutes, MaxGroups"
+    "search": "wildbirds.visit wildbirds.test wildbirds.status wildbirds.stop wildbirds.auto wildbirds.inspect Automatic, VisitMinutes, BetweenVisitsMinutes, MaxGroups wildbirds.visit wildbirds.test wildbirds.status wildbirds.stop wildbirds.auto wildbirds.inspect",
+    "commands": "wildbirds.visit|wildbirds.test|wildbirds.status|wildbirds.stop|wildbirds.auto|wildbirds.inspect"
   },
   {
     "id": "heavy-machinery",
@@ -378,7 +390,8 @@ window.onlyRustCatalog = [
       "Source v0.2.0",
       "Passing Ray"
     ],
-    "search": "/loader No separate configuration options verified."
+    "search": "/loader No separate configuration options verified. /loader",
+    "commands": "/loader"
   },
   {
     "id": "auto-trains",
@@ -398,7 +411,8 @@ window.onlyRustCatalog = [
       "Source v0.1.8",
       "Passing Ray"
     ],
-    "search": "autotrain.add autotrain.remove autotrain.list autotrain.stopall autotrain.highspeed autotrain.recovery autotrain.groupstatus autotrain.surfaceaudit autotrain.diagnostics /autotrain SettingsRevision, MaximumSurfaceTrains, UndergroundExclusionDepthMeters, CruiseSpeedKmh, EnableReverseRecovery, BlockedBeforeRecoverySeconds, ReverseRecoverySpeedKmh, ReverseRecoveryDistanceMeters"
+    "search": "autotrain.add autotrain.remove autotrain.list autotrain.stopall autotrain.highspeed autotrain.recovery autotrain.groupstatus autotrain.surfaceaudit autotrain.diagnostics /autotrain SettingsRevision, MaximumSurfaceTrains, UndergroundExclusionDepthMeters, CruiseSpeedKmh, EnableReverseRecovery, BlockedBeforeRecoverySeconds, ReverseRecoverySpeedKmh, ReverseRecoveryDistanceMeters autotrain.add autotrain.remove autotrain.list autotrain.stopall autotrain.highspeed autotrain.recovery autotrain.groupstatus autotrain.surfaceaudit autotrain.diagnostics /autotrain",
+    "commands": "autotrain.add|autotrain.remove|autotrain.list|autotrain.stopall|autotrain.highspeed|autotrain.recovery|autotrain.groupstatus|autotrain.surfaceaudit|autotrain.diagnostics|/autotrain"
   },
   {
     "id": "auto-excavator-no-diesel",
@@ -418,7 +432,8 @@ window.onlyRustCatalog = [
       "Source v0.1.1",
       "Passing Ray"
     ],
-    "search": "aend.start aend.stop aend.status aend.diagnose Enabled, EveryHours, DurationMinutes, AutomaticAirdropChargeSeconds, Announce, ResumeEvent, ExperimentalFuelFreeEngine"
+    "search": "aend.start aend.stop aend.status aend.diagnose Enabled, EveryHours, DurationMinutes, AutomaticAirdropChargeSeconds, Announce, ResumeEvent, ExperimentalFuelFreeEngine aend.start aend.stop aend.status aend.diagnose",
+    "commands": "aend.start|aend.stop|aend.status|aend.diagnose"
   },
   {
     "id": "excavator-engine-probe",
@@ -438,7 +453,8 @@ window.onlyRustCatalog = [
       "Source v0.1.0",
       "Passing Ray"
     ],
-    "search": "excprobe.dump No separate configuration options verified."
+    "search": "excprobe.dump No separate configuration options verified. excprobe.dump",
+    "commands": "excprobe.dump"
   },
   {
     "id": "my-ufo",
@@ -458,7 +474,8 @@ window.onlyRustCatalog = [
       "Source v0.1.0",
       "Passing Ray"
     ],
-    "search": "myufo.spawn myufo.status myufo.remove No separate configuration options verified."
+    "search": "myufo.spawn myufo.status myufo.remove No separate configuration options verified. myufo.spawn myufo.status myufo.remove",
+    "commands": "myufo.spawn|myufo.status|myufo.remove"
   },
   {
     "id": "ufos",
@@ -478,7 +495,8 @@ window.onlyRustCatalog = [
       "Source v1.0.4",
       "Passing Ray"
     ],
-    "search": "/ufo ufo No separate configuration options verified."
+    "search": "/ufo ufo No separate configuration options verified. /ufo ufo",
+    "commands": "/ufo|ufo"
   },
   {
     "id": "uap-guardians",
@@ -498,7 +516,8 @@ window.onlyRustCatalog = [
       "Source v0.5.3",
       "Passing Ray"
     ],
-    "search": "/guardians.test guardians.test guardians.on guardians.off guardians.status guardians.start Enabled, FirstEventDelay, MaxGuardians, FleetConfigVersion, MaxReconCraft, ReconWidth, ExcludeAdmins, HubName"
+    "search": "/guardians.test guardians.test guardians.on guardians.off guardians.status guardians.start Enabled, FirstEventDelay, MaxGuardians, FleetConfigVersion, MaxReconCraft, ReconWidth, ExcludeAdmins, HubName /guardians.test guardians.test guardians.on guardians.off guardians.status guardians.start",
+    "commands": "/guardians.test|guardians.test|guardians.on|guardians.off|guardians.status|guardians.start"
   },
   {
     "id": "christmas-night-sky",
@@ -518,7 +537,8 @@ window.onlyRustCatalog = [
       "Source v1.0.1",
       "Passing Ray"
     ],
-    "search": "nightsky.status nightsky.start nightsky.stop nightsky.test nightsky.gifts Enabled, NightStartHour, NightEndHour, RequireNativeNight, MonumentRadius, MinShowIntervalSeconds, MaxShowIntervalSeconds, MinFireworks"
+    "search": "nightsky.status nightsky.start nightsky.stop nightsky.test nightsky.gifts Enabled, NightStartHour, NightEndHour, RequireNativeNight, MonumentRadius, MinShowIntervalSeconds, MaxShowIntervalSeconds, MinFireworks nightsky.status nightsky.start nightsky.stop nightsky.test nightsky.gifts",
+    "commands": "nightsky.status|nightsky.start|nightsky.stop|nightsky.test|nightsky.gifts"
   },
   {
     "id": "pylon-lights",
@@ -538,7 +558,8 @@ window.onlyRustCatalog = [
       "Source v0.2.0",
       "Passing Ray"
     ],
-    "search": "/pylonlights AutomaticDetection, UseDynamicSunTimes, OnHour, OffHour, CheckInterval, LookDistance, NearestDistance, MinimumPylonSpacing"
+    "search": "/pylonlights AutomaticDetection, UseDynamicSunTimes, OnHour, OffHour, CheckInterval, LookDistance, NearestDistance, MinimumPylonSpacing /pylonlights",
+    "commands": "/pylonlights"
   },
   {
     "id": "stars-pack",
@@ -558,7 +579,8 @@ window.onlyRustCatalog = [
       "Source v0.6.3",
       "Passing Ray"
     ],
-    "search": "/starspack No separate configuration options verified."
+    "search": "/starspack No separate configuration options verified. /starspack",
+    "commands": "/starspack"
   },
   {
     "id": "jellyfish",
@@ -578,7 +600,8 @@ window.onlyRustCatalog = [
       "Source v1.0.2",
       "Passing Ray"
     ],
-    "search": "jellyfish.test jellyfish.debug jellyfish.status jellyfish.pause jellyfish.clear No separate configuration options verified."
+    "search": "jellyfish.test jellyfish.debug jellyfish.status jellyfish.pause jellyfish.clear No separate configuration options verified. jellyfish.test jellyfish.debug jellyfish.status jellyfish.pause jellyfish.clear",
+    "commands": "jellyfish.test|jellyfish.debug|jellyfish.status|jellyfish.pause|jellyfish.clear"
   },
   {
     "id": "alien-symphony",
@@ -598,7 +621,8 @@ window.onlyRustCatalog = [
       "Source v1.0.11",
       "Passing Ray"
     ],
-    "search": "/symphony No separate configuration options verified."
+    "search": "/symphony No separate configuration options verified. /symphony",
+    "commands": "/symphony"
   },
   {
     "id": "tc-stereo",
@@ -618,7 +642,8 @@ window.onlyRustCatalog = [
       "Source v1.0.0",
       "Passing Ray"
     ],
-    "search": "tcstereo.status tcstereo.scan tcstereo.on tcstereo.off /tcstereo Enabled, LocalX, LocalY, LocalZ, LocalYaw, SkipObstructed, FreePower"
+    "search": "tcstereo.status tcstereo.scan tcstereo.on tcstereo.off /tcstereo Enabled, LocalX, LocalY, LocalZ, LocalYaw, SkipObstructed, FreePower tcstereo.status tcstereo.scan tcstereo.on tcstereo.off /tcstereo",
+    "commands": "tcstereo.status|tcstereo.scan|tcstereo.on|tcstereo.off|/tcstereo"
   },
   {
     "id": "sound",
@@ -639,7 +664,7 @@ window.onlyRustCatalog = [
       "Native sound effects",
       "Saved selections"
     ],
-    "search": "sound.help sound.find sound.all sound.list sound.next sound.prev sound.play sound.keep sound.reject sound.favorites sound.restore sound.mix sound.stop",
+    "search": "sound.help sound.find sound.all sound.list sound.next sound.prev sound.play sound.keep sound.reject sound.favorites sound.restore sound.mix sound.stop sound.help sound.find sound.all sound.list sound.next sound.prev sound.play sound.keep sound.reject sound.favorites sound.restore sound.mix sound.stop",
     "commands": "sound.help|sound.find|sound.all|sound.list|sound.next|sound.prev|sound.play|sound.keep|sound.reject|sound.favorites|sound.restore|sound.mix|sound.stop",
     "archive": "AussieMafia_Lotto_Sound_Compile_Hotfix.zip"
   },
@@ -661,7 +686,7 @@ window.onlyRustCatalog = [
       "Free daily draw",
       "Persistent prizes"
     ],
-    "search": "lotto.on lotto.off lotto.test lotto.draw lotto.cancel lotto.status",
+    "search": "lotto.on lotto.off lotto.test lotto.draw lotto.cancel lotto.status lotto.on lotto.off lotto.test lotto.draw lotto.cancel lotto.status",
     "commands": "lotto.on|lotto.off|lotto.test|lotto.draw|lotto.cancel|lotto.status",
     "archive": "AussieMafia_Lotto_Sound_Compile_Hotfix.zip"
   },
@@ -683,7 +708,8 @@ window.onlyRustCatalog = [
       "Source v0.5.12",
       "Passing Ray"
     ],
-    "search": "/aphome /aphomeprox /aphomelife ApartmentSearchRadius, ActivityCheckSeconds, LeaseActivityHours, MaxDeployablesPerApartment, StripDefaultFurniture, EntityScanRadius, DefaultFurnitureMatchTolerance, BlockStructuralBuilding"
+    "search": "/aphome /aphomeprox /aphomelife ApartmentSearchRadius, ActivityCheckSeconds, LeaseActivityHours, MaxDeployablesPerApartment, StripDefaultFurniture, EntityScanRadius, DefaultFurnitureMatchTolerance, BlockStructuralBuilding /aphomeprox /aphomelife",
+    "commands": "/aphomeprox|/aphomelife"
   },
   {
     "id": "prefab-to-copypaste",
@@ -703,7 +729,8 @@ window.onlyRustCatalog = [
       "Source v1.3.0",
       "Passing Ray"
     ],
-    "search": "/ptcp ptcp.convert No separate configuration options verified."
+    "search": "/ptcp ptcp.convert No separate configuration options verified. /ptcp ptcp.convert",
+    "commands": "/ptcp|ptcp.convert"
   },
   {
     "id": "glow-man",
@@ -723,7 +750,8 @@ window.onlyRustCatalog = [
       "Source v1.2.0",
       "Passing Ray"
     ],
-    "search": "/glow No separate configuration options verified."
+    "search": "/glow No separate configuration options verified. ",
+    "commands": ""
   },
   {
     "id": "passing-ray-control-deck",
@@ -743,7 +771,8 @@ window.onlyRustCatalog = [
       "Source v1.0.2",
       "Passing Ray"
     ],
-    "search": "/pr pr.deck Command buttons"
+    "search": "/pr pr.deck Command buttons /pr",
+    "commands": "/pr"
   },
   {
     "id": "aussie-mafia-raid-limiter",
@@ -763,7 +792,8 @@ window.onlyRustCatalog = [
       "Source v1.0.0",
       "Passing Ray"
     ],
-    "search": "/raidstatus /raidlimit BrandName, ChatPrefix, DailyRaidLimit, RaidWindowHours, DamageThreshold, AllowContinuedRaidOnSameTarget, SyncWithTeams, EnableClanSync"
+    "search": "/raidstatus /raidlimit BrandName, ChatPrefix, DailyRaidLimit, RaidWindowHours, DamageThreshold, AllowContinuedRaidOnSameTarget, SyncWithTeams, EnableClanSync /raidstatus /raidlimit",
+    "commands": "/raidstatus|/raidlimit"
   },
   {
     "id": "ban-hide-chat",
@@ -783,7 +813,8 @@ window.onlyRustCatalog = [
       "Source v1.0.0",
       "Passing Ray"
     ],
-    "search": " No separate configuration options verified."
+    "search": " No separate configuration options verified. ",
+    "commands": ""
   },
   {
     "id": "nightmare-welcome",
@@ -803,7 +834,8 @@ window.onlyRustCatalog = [
       "Source v1.3.0",
       "Passing Ray"
     ],
-    "search": "/info /rules No separate configuration options verified."
+    "search": "/info /rules No separate configuration options verified. /info /rules",
+    "commands": "/info|/rules"
   },
   {
     "id": "world-manager-ui",
@@ -823,7 +855,8 @@ window.onlyRustCatalog = [
       "Source v3.7.0",
       "Passing Ray"
     ],
-    "search": "/worldmanager /wm /cleanupui /wmscan wmui.togglemaster wmui.toggle wmui.remove wmui.preset wmui.scan wmui.blockscan wmui.unblockscan HardBlockEnabled, RemoveExistingOnLoad, AutoCleanupSeconds, ProtectPluginManagedBots"
+    "search": "/worldmanager /wm /cleanupui /wmscan wmui.togglemaster wmui.toggle wmui.remove wmui.preset wmui.scan wmui.blockscan wmui.unblockscan HardBlockEnabled, RemoveExistingOnLoad, AutoCleanupSeconds, ProtectPluginManagedBots /worldmanager /wm /cleanupui /wmscan",
+    "commands": "/worldmanager|/wm|/cleanupui|/wmscan"
   },
   {
     "id": "ram-control-centre",
@@ -843,7 +876,8 @@ window.onlyRustCatalog = [
       "Source v1.4.2",
       "Passing Ray"
     ],
-    "search": "/ramtools /ram DroppedItemsMinimumAgeMinutes, BackpacksMinimumAgeMinutes, CorpsesMinimumAgeMinutes, EnableDroppedItemCleanup, EnableBackpackCleanup, EnableCorpseCleanup, EnableDeadNpcCleanup, TopPrefabRows"
+    "search": "/ramtools /ram DroppedItemsMinimumAgeMinutes, BackpacksMinimumAgeMinutes, CorpsesMinimumAgeMinutes, EnableDroppedItemCleanup, EnableBackpackCleanup, EnableCorpseCleanup, EnableDeadNpcCleanup, TopPrefabRows /ramtools /ram",
+    "commands": "/ramtools|/ram"
   },
   {
     "id": "billboard-watch",
@@ -863,7 +897,8 @@ window.onlyRustCatalog = [
       "Source v1.2.0",
       "Passing Ray"
     ],
-    "search": "/billboardlog /signlog billboardwatch.clear TrackAll, AutoBanOnUnauthorizedEdit, ProtectAdminOwnedSigns, ProtectUnownedSigns, BanReason, RestorePreviousImage, LogDamage, LogDestruction"
+    "search": "/billboardlog /signlog billboardwatch.clear TrackAll, AutoBanOnUnauthorizedEdit, ProtectAdminOwnedSigns, ProtectUnownedSigns, BanReason, RestorePreviousImage, LogDamage, LogDestruction /billboardlog /signlog billboardwatch.clear",
+    "commands": "/billboardlog|/signlog|billboardwatch.clear"
   },
   {
     "id": "entity-cleanup-ui",
@@ -883,7 +918,8 @@ window.onlyRustCatalog = [
       "Source v1.3.0",
       "Passing Ray"
     ],
-    "search": "/cleanupui /cleanui cleanupui.togglecategory cleanupui.remove cleanupui.purge HardBlockEnabled, RemoveExistingOnLoad"
+    "search": "/cleanupui /cleanui cleanupui.togglecategory cleanupui.remove cleanupui.purge HardBlockEnabled, RemoveExistingOnLoad ",
+    "commands": ""
   },
   {
     "id": "cleanup-manager",
@@ -903,7 +939,8 @@ window.onlyRustCatalog = [
       "Source v1.0.0",
       "Passing Ray"
     ],
-    "search": "/cleanupbags /cleanupbodies /cleanupcorpses /cleanuphorses /cleanupboats /cleanupvehicles /cleanupall cleanupmanager.bags cleanupmanager.bodies cleanupmanager.corpses cleanupmanager.horses cleanupmanager.boats cleanupmanager.vehicles cleanupmanager.all AutoBackpackCleanupEnabled, AutoDeadBodyCleanupEnabled, AutoCleanupMinutes, AnnounceAutomaticCleanup"
+    "search": "/cleanupbags /cleanupbodies /cleanupcorpses /cleanuphorses /cleanupboats /cleanupvehicles /cleanupall cleanupmanager.bags cleanupmanager.bodies cleanupmanager.corpses cleanupmanager.horses cleanupmanager.boats cleanupmanager.vehicles cleanupmanager.all AutoBackpackCleanupEnabled, AutoDeadBodyCleanupEnabled, AutoCleanupMinutes, AnnounceAutomaticCleanup /cleanupbags /cleanupbodies /cleanupcorpses /cleanuphorses /cleanupboats /cleanupvehicles /cleanupall cleanupmanager.bags cleanupmanager.bodies cleanupmanager.corpses cleanupmanager.horses cleanupmanager.boats cleanupmanager.vehicles cleanupmanager.all",
+    "commands": "/cleanupbags|/cleanupbodies|/cleanupcorpses|/cleanuphorses|/cleanupboats|/cleanupvehicles|/cleanupall|cleanupmanager.bags|cleanupmanager.bodies|cleanupmanager.corpses|cleanupmanager.horses|cleanupmanager.boats|cleanupmanager.vehicles|cleanupmanager.all"
   },
   {
     "id": "scoreboard-aim-lobby",
@@ -923,7 +960,8 @@ window.onlyRustCatalog = [
       "Source v3.1.0",
       "Passing Ray"
     ],
-    "search": "/aim No separate configuration options verified."
+    "search": "/aim No separate configuration options verified. ",
+    "commands": ""
   },
   {
     "id": "scoreboard-aim-ui",
@@ -943,7 +981,8 @@ window.onlyRustCatalog = [
       "Source v3.1.0",
       "Passing Ray"
     ],
-    "search": "/scoreboardui /sbui /scoreboardlobby /scoreboardarenas scoreboardaimui.discord scoreboardaimui.join scoreboardaimui.createroom scoreboardaimui.vip scoreboardaimui.leave MenuChatCommand, ForceOverrideMenuChatCommand"
+    "search": "/scoreboardui /sbui /scoreboardlobby /scoreboardarenas scoreboardaimui.discord scoreboardaimui.join scoreboardaimui.createroom scoreboardaimui.vip scoreboardaimui.leave MenuChatCommand, ForceOverrideMenuChatCommand ",
+    "commands": ""
   },
   {
     "id": "scoreboard-australia",
@@ -963,7 +1002,8 @@ window.onlyRustCatalog = [
       "Source v5.2.0",
       "Passing Ray"
     ],
-    "search": "/scoreboardui /sbui /scoreboardlobby /scoreboardarenas /scoreboardedit /scoreboardeditstatus scoreboardaimui.rankcat scoreboardaimui.rankpage scoreboardaimui.openranked scoreboardaimui.discord scoreboardaimui.serverjoin scoreboardaimui.discordrefresh scoreboardaimui.join scoreboardaimui.scubajoin scoreboardaimui.scubaleave scoreboardaimui.createroom scoreboardaimui.vip /vipaim /mainlobby scoreboardaimui.vipopen scoreboardaimui.vipreturn scoreboardaimui.leave scoreboardqueue.join scoreboardqueue.leave /leavequeue scoreboarduieditor.step scoreboarduieditor.resize MenuChatCommand, ForceOverrideMenuChatCommand"
+    "search": "/scoreboardui /sbui /scoreboardlobby /scoreboardarenas /scoreboardedit /scoreboardeditstatus scoreboardaimui.rankcat scoreboardaimui.rankpage scoreboardaimui.openranked scoreboardaimui.discord scoreboardaimui.serverjoin scoreboardaimui.discordrefresh scoreboardaimui.join scoreboardaimui.scubajoin scoreboardaimui.scubaleave scoreboardaimui.createroom scoreboardaimui.vip /vipaim /mainlobby scoreboardaimui.vipopen scoreboardaimui.vipreturn scoreboardaimui.leave scoreboardqueue.join scoreboardqueue.leave /leavequeue scoreboarduieditor.step scoreboarduieditor.resize MenuChatCommand, ForceOverrideMenuChatCommand /vipaim /mainlobby /leavequeue",
+    "commands": "/vipaim|/mainlobby|/leavequeue"
   },
   {
     "id": "scoreboard-queue",
@@ -983,7 +1023,8 @@ window.onlyRustCatalog = [
       "Source v1.0.1",
       "Passing Ray"
     ],
-    "search": "scoreboardqueue.join scoreboardqueue.leave CheckIntervalSeconds, EstimatedSecondsPerPlayer, AutoJoin, ShowStatusBox, StatusAnchorMin, StatusAnchorMax"
+    "search": "scoreboardqueue.join scoreboardqueue.leave CheckIntervalSeconds, EstimatedSecondsPerPlayer, AutoJoin, ShowStatusBox, StatusAnchorMin, StatusAnchorMax ",
+    "commands": ""
   },
   {
     "id": "scoreboard-ui-editor",
@@ -1003,7 +1044,8 @@ window.onlyRustCatalog = [
       "Source v1.1.0",
       "Passing Ray"
     ],
-    "search": "/scoreboardeditstatus /scoreboardedit scoreboarduieditor.step scoreboarduieditor.resize No separate configuration options verified."
+    "search": "/scoreboardeditstatus /scoreboardedit scoreboarduieditor.step scoreboarduieditor.resize No separate configuration options verified. /scoreboardeditstatus /scoreboardedit",
+    "commands": "/scoreboardeditstatus|/scoreboardedit"
   },
   {
     "id": "glow-jungle",
@@ -1023,53 +1065,52 @@ window.onlyRustCatalog = [
       "Source v0.9.6",
       "Passing Ray"
     ],
-    "search": "/glowjungle Enabled, ActivationRadius, RemovalRadius, UpdateIntervalSeconds, MaxActiveTreeLights, IgnoreSaplings, GlowColor, GlowScale"
+    "search": "/glowjungle Enabled, ActivationRadius, RemovalRadius, UpdateIntervalSeconds, MaxActiveTreeLights, IgnoreSaplings, GlowColor, GlowScale /glowjungle",
+    "commands": "/glowjungle"
   },
   {
     "id": "aussie-mafia-homes",
     "name": "Aussie Mafia Homes",
     "category": "Gameplay",
-    "status": "Field test",
-    "version": "0.1.2",
-    "description": "Free community apartments with private welcome and home lookup.",
+    "status": "Experimental",
+    "version": "0.1.7",
+    "description": "Assign apartments and display residents’ names above the doors.",
     "image": "",
-    "alt": "Aussie Mafia Homes",
+    "alt": "Apartment signs",
     "file": "AussieMafiaHomes.cs",
     "author": "Aussie Mafia",
     "num": "51",
-    "tag": "A home for every survivor",
-    "detail": "The v0.1.2 build loaded and discovered 62 native rooms in one building on 19 December. Eviction-delay protection was reported active. Actual room allocation, keys, terminal rent, signs and persistence still need an end-to-end player test. The goal is a home with no player payment or obligation; the native rent mechanism still requires validation.",
+    "tag": "Apartment signs",
+    "detail": "Check homes.status after a restart. To align all signs, stand in the corridor one to two metres from a closed door, face it and run /homesigns as admin. Allow 20 seconds. Keep the existing config and room data.",
     "features": [
-      "Private /apartment and /apartments lookup",
-      "Native apartment ownership",
-      "Free housing goal"
+      "Apartment signs",
+      "Carbon"
     ],
-    "search": "/apartment /apartments homes.status homes.probe",
-    "commands": "/apartment|/apartments|homes.status|homes.probe",
-    "archive": "AussieMafiaHomes.zip"
+    "search": "/apartment /apartments homes.status homes.probe /apartment /apartments homes.status /homesigns homes.probe",
+    "commands": "/apartment|/apartments|homes.status|/homesigns|homes.probe",
+    "archive": "AussieMafiaHomes_v0.1.7.zip"
   },
   {
     "id": "skyhome",
-    "name": "SkyHome Mark II",
+    "name": "SkyHome Fleet",
     "category": "Vehicles",
     "status": "Experimental",
-    "version": "0.2.6",
-    "description": "A private saucer-shaped flying residence built from Rust entities.",
-    "image": "",
-    "alt": "SkyHome Mark II",
+    "version": "0.4.6",
+    "description": "Pilot one of five flying homes and call it back with a clap.",
+    "image": "dec23/fleet.webp",
+    "alt": "Fleet concept",
     "file": "SkyHome.cs",
     "author": "Passing Ray",
     "num": "52",
-    "tag": "A home in the sky",
-    "detail": "The 0.2.6 package is the latest archived iteration. Marcus reported a spawned saucer, but missing ladder hatches and a nonfunctional pilot seat in the development run. A dedicated pilot chair, working interior access, banking and passenger safety remain the next tests.",
+    "tag": "Fleet concept",
+    "detail": "Spawn A through E while alive and unmounted. Use the ladder and E at the helm. Step off, face your empty ship within 300 m and wave to park 30 m above terrain. Clap to recall it. Check marker privacy before PvP use.",
     "features": [
-      "Whole-craft banking prototype",
-      "Interior and pilot controls",
-      "Private flight test"
+      "Fleet concept",
+      "Carbon"
     ],
-    "search": "skyhome.spawn skyhome.sync skyhome.lights skyhome.access skyhome.skin skyhome.status skyhome.board skyhome.exit skyhome.remove skyhome.pilot skyhome.roof skyhome.turn skyhome.bank skyhome.park skyhome.hold skyhome.abduct skyhome.beamtest skyhome.release skyhome.leave",
-    "commands": "skyhome.spawn|skyhome.sync|skyhome.lights|skyhome.access|skyhome.skin|skyhome.status|skyhome.board|skyhome.exit|skyhome.remove|skyhome.pilot|skyhome.roof|skyhome.turn|skyhome.bank|skyhome.park|skyhome.hold|skyhome.abduct|skyhome.beamtest|skyhome.release|skyhome.leave",
-    "archive": "SkyHome_MarkII_v0.2.6.zip"
+    "search": "skyhome.spawn skyhome.sync skyhome.lights skyhome.access skyhome.skin skyhome.status skyhome.board skyhome.exit skyhome.remove skyhome.pilot skyhome.roof skyhome.turn skyhome.bank skyhome.park skyhome.hold skyhome.abduct skyhome.beamtest skyhome.release skyhome.leave skyhome.spawn A skyhome.visit A skyhome.status skyhome.up skyhome.marker on skyhome.marker off skyhome.land skyhome.takeoff skyhome.fleet skyhome.design skyhome.select skyhome.check skyhome.frame skyhome.sync skyhome.hatches skyhome.searchlight skyhome.lights skyhome.code skyhome.allocate skyhome.access skyhome.skin skyhome.board skyhome.exit skyhome.pilot skyhome.roof skyhome.cabin skyhome.belly skyhome.turn skyhome.bank skyhome.dismount skyhome.park skyhome.hold skyhome.abduct skyhome.beamtest skyhome.release skyhome.leave skyhome.ladder skyhome.secure skyhome.furniture skyhome.remove",
+    "commands": "skyhome.spawn A|skyhome.visit A|skyhome.status|skyhome.up|skyhome.marker on|skyhome.marker off|skyhome.land|skyhome.takeoff|skyhome.fleet|skyhome.design|skyhome.select|skyhome.check|skyhome.frame|skyhome.sync|skyhome.hatches|skyhome.searchlight|skyhome.lights|skyhome.code|skyhome.allocate|skyhome.access|skyhome.skin|skyhome.board|skyhome.exit|skyhome.pilot|skyhome.roof|skyhome.cabin|skyhome.belly|skyhome.turn|skyhome.bank|skyhome.dismount|skyhome.park|skyhome.hold|skyhome.abduct|skyhome.beamtest|skyhome.release|skyhome.leave|skyhome.ladder|skyhome.secure|skyhome.furniture|skyhome.remove",
+    "archive": "SkyHome_Fleet_v0.4.6.zip"
   },
   {
     "id": "first-contact",
@@ -1090,7 +1131,7 @@ window.onlyRustCatalog = [
       "Companion orbs",
       "Passenger shuttle prototype"
     ],
-    "search": "/firstcontact status /firstcontact test /firstcontact visit /firstcontact routes /firstcontact stop /abduct /firstcontact",
+    "search": "/firstcontact status /firstcontact test /firstcontact visit /firstcontact routes /firstcontact stop /abduct /firstcontact /firstcontact status /firstcontact test /firstcontact visit /firstcontact routes /firstcontact stop /abduct /firstcontact",
     "commands": "/firstcontact status|/firstcontact test|/firstcontact visit|/firstcontact routes|/firstcontact stop|/abduct|/firstcontact",
     "archive": "FirstContact_v0.9.4_Room_Recovery.zip"
   },
@@ -1113,7 +1154,7 @@ window.onlyRustCatalog = [
       "Matched monument arrivals",
       "Private server link"
     ],
-    "search": "mafiagates.status",
+    "search": "mafiagates.status mafiagates.status",
     "commands": "mafiagates.status",
     "archive": "AussieMafiaGates.zip"
   },
@@ -1136,7 +1177,7 @@ window.onlyRustCatalog = [
       "Compatibility report",
       "Explicit partial export"
     ],
-    "search": "prefab.list prefab.convert <file> prefab.convert <file> partial prefab.convert",
+    "search": "prefab.list prefab.convert <file> prefab.convert <file> partial prefab.convert prefab.list prefab.convert <file> prefab.convert <file> partial prefab.convert",
     "commands": "prefab.list|prefab.convert <file>|prefab.convert <file> partial|prefab.convert",
     "archive": "AussieMafiaPrefabConverter_v0.1.1.zip"
   },
@@ -1159,7 +1200,7 @@ window.onlyRustCatalog = [
       "Transform compatibility",
       "Local report"
     ],
-    "search": "prefabaudit.scan",
+    "search": "prefabaudit.scan prefabaudit.scan",
     "commands": "prefabaudit.scan",
     "archive": "AussieMafiaPrefabAudit.zip"
   },
@@ -1182,7 +1223,7 @@ window.onlyRustCatalog = [
       "Temporary test stand",
       "Removal and audit controls"
     ],
-    "search": "billboard.test billboard.remove billboard.status billboard.audit",
+    "search": "billboard.test billboard.remove billboard.status billboard.audit billboard.test billboard.remove billboard.status billboard.audit",
     "commands": "billboard.test|billboard.remove|billboard.status|billboard.audit",
     "archive": "AussieMafiaBillboard.zip"
   },
@@ -1205,7 +1246,7 @@ window.onlyRustCatalog = [
       "Preview and backup",
       "Existing CopyPaste integration"
     ],
-    "search": "/bases /bases <search> /basegallery basegallery.rescan basegallery.search basegallery.ui",
+    "search": "/bases /bases <search> /basegallery basegallery.rescan basegallery.search basegallery.ui /bases /bases <search> /basegallery basegallery.rescan basegallery.search basegallery.ui",
     "commands": "/bases|/bases <search>|/basegallery|basegallery.rescan|basegallery.search|basegallery.ui",
     "archive": "CopyPasteBrowser_v1.0.3.zip"
   },
@@ -1227,7 +1268,7 @@ window.onlyRustCatalog = [
       "Automatic one-time kit",
       "Preserve inventory"
     ],
-    "search": "",
+    "search": " ",
     "commands": "",
     "archive": "FrostlandSurvival.zip"
   },
@@ -1235,24 +1276,23 @@ window.onlyRustCatalog = [
     "id": "max-control",
     "name": "Max Control",
     "category": "Admin",
-    "status": "Source only",
-    "version": "1.0.1",
-    "description": "A private admin-only visual command centre for the living-world plugins.",
+    "status": "Experimental",
+    "version": "1.0.2",
+    "description": "Open the admin menu for sky events, wildlife and server tools.",
     "image": "",
-    "alt": "Max Control",
+    "alt": "Server controls",
     "file": "MaxControl.cs",
     "author": "Passing Ray",
     "num": "60",
-    "tag": "The control room",
-    "detail": "The v1.0.1 package routes commands privately, presents controls for loaded modules and offers confirmations for high-impact actions. Each participating plugin still enforces its own requirements; verify the exact loaded versions.",
+    "tag": "Server controls",
+    "detail": "Use Sky for Stormray and Wildlife for walking trees and birds. Install the matching plugins separately. Preserve newer TreeGolems files when restoring the December bundle. Review optional plugins individually to avoid overlapping events.",
     "features": [
-      "/max control hub",
-      "/ore mining screen",
-      "Private routing"
+      "Server controls",
+      "Carbon"
     ],
-    "search": "/max /ore /max home maxcontrol.ui",
-    "commands": "/max|/ore|/max home|maxcontrol.ui",
-    "archive": "MaxControl_v1.0.1.zip"
+    "search": "/max /ore /max home maxcontrol.ui /max /ore",
+    "commands": "/max|/ore",
+    "archive": "NeverendingStory_Plugins_MaxControl.zip"
   },
   {
     "id": "mining-director",
@@ -1273,7 +1313,7 @@ window.onlyRustCatalog = [
       "Protected fuel",
       "Timed controls"
     ],
-    "search": "/excavator /exgov /quarry /mining mining.excavator mining.quarry mining.control",
+    "search": "/excavator /exgov /quarry /mining mining.excavator mining.quarry mining.control /excavator /exgov /quarry /mining mining.excavator mining.quarry mining.control",
     "commands": "/excavator|/exgov|/quarry|/mining|mining.excavator|mining.quarry|mining.control",
     "archive": "MiningDirector_v1.0.1.zip"
   },
@@ -1296,7 +1336,7 @@ window.onlyRustCatalog = [
       "Native interception check",
       "Admin console controls"
     ],
-    "search": "commandguard.status commandguard.on commandguard.off commandguard.test",
+    "search": "commandguard.status commandguard.on commandguard.off commandguard.test commandguard.status commandguard.on commandguard.off commandguard.test",
     "commands": "commandguard.status|commandguard.on|commandguard.off|commandguard.test",
     "archive": "CommandGuard_v1.1.0.zip"
   },
@@ -1319,7 +1359,7 @@ window.onlyRustCatalog = [
       "Native encounter finale",
       "Admin preview and test"
     ],
-    "search": "brad.soundtest brad.flighttest brad.flight brad.preview brad.test brad.status brad.stop brad.auto",
+    "search": "brad.soundtest brad.flighttest brad.flight brad.preview brad.test brad.status brad.stop brad.auto brad.soundtest brad.flighttest brad.flight brad.preview brad.test brad.status brad.stop brad.auto",
     "commands": "brad.soundtest|brad.flighttest|brad.flight|brad.preview|brad.test|brad.status|brad.stop|brad.auto",
     "archive": "Brad_v0.3.0.zip"
   },
@@ -1341,7 +1381,7 @@ window.onlyRustCatalog = [
       "Opt-in event director",
       "Start and stop controls"
     ],
-    "search": "worldjourney.start worldjourney.stop worldjourney.status",
+    "search": "worldjourney.start worldjourney.stop worldjourney.status worldjourney.start worldjourney.stop worldjourney.status",
     "commands": "worldjourney.start|worldjourney.stop|worldjourney.status",
     "archive": "AussieMafia_PvE_Recent_Plugins_2026-12-19.zip"
   },
@@ -1364,7 +1404,7 @@ window.onlyRustCatalog = [
       "Player data",
       "Original author credited"
     ],
-    "search": "/ggcopyclothing /ggcopyclothingleader /ggstart pvp.start pvp.stop ggstart /ggend ggend /ggsetcentrepoint ggresetscoreboard /ggclearoldentities ggclearoldentities closeggscoremenu /ggpoints gg.fixspawns",
+    "search": "/ggcopyclothing /ggcopyclothingleader /ggstart pvp.start pvp.stop ggstart /ggend ggend /ggsetcentrepoint ggresetscoreboard /ggclearoldentities ggclearoldentities closeggscoremenu /ggpoints gg.fixspawns /ggcopyclothing /ggcopyclothingleader /ggstart pvp.start pvp.stop ggstart /ggend ggend /ggsetcentrepoint ggresetscoreboard /ggclearoldentities ggclearoldentities closeggscoremenu /ggpoints gg.fixspawns",
     "commands": "/ggcopyclothing|/ggcopyclothingleader|/ggstart|pvp.start|pvp.stop|ggstart|/ggend|ggend|/ggsetcentrepoint|ggresetscoreboard|/ggclearoldentities|ggclearoldentities|closeggscoremenu|/ggpoints|gg.fixspawns",
     "archive": "PVP-v1.0.24.zip"
   },
@@ -1387,9 +1427,207 @@ window.onlyRustCatalog = [
       "Welcome and editor controls",
       "Original authors credited"
     ],
-    "search": "wc_main wc_editor wc_banner.status /welcomeedit /welcomethemes",
+    "search": "wc_main wc_editor wc_banner.status /welcomeedit /welcomethemes wc_main wc_editor wc_banner.status /welcomeedit /welcomethemes",
     "commands": "wc_main|wc_editor|wc_banner.status|/welcomeedit|/welcomethemes",
     "archive": "AussieThunder_Badlands_WelcomeController_v2.3.1.zip"
+  },
+  {
+    "id": "royal-patrols",
+    "num": "67",
+    "name": "Aussie Royal Patrols",
+    "version": "0.7.0",
+    "category": "Events",
+    "file": "AussieRoyalPatrols.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Four mounted guards patrol the roads with torches and defend against predators.",
+    "detail": "As an admin with aussieroyalpatrols.admin, face 20 m of clear ground. Spawn the patrol, then use /guard to find it. On a custom map without a usable road, choose roam. Rail and path replace the current route. Use motion to check a stuck rider.",
+    "features": [
+      "Mounted patrols",
+      "Carbon"
+    ],
+    "commands": "/royalpatrol spawn|royalpatrol.spawn|/guard|/royalpatrol status|/royalpatrol road|/royalpatrol motion|/royalpatrol rail|/royalpatrol path|/royalpatrol roam|/royalpatrol torches|/royalpatrol perf|/royalpatrol respawn|/royalpatrol lights 4|/royalpatrol stop|/royalpatrol start|/royalpatrol remove",
+    "image": "dec23/patrol.webp",
+    "alt": "Mounted patrols",
+    "tag": "Mounted patrols",
+    "archive": "Aussie_Royal_Patrols_v0.7.0_Carbon.zip",
+    "search": " /royalpatrol spawn royalpatrol.spawn /guard /royalpatrol status /royalpatrol road /royalpatrol motion /royalpatrol rail /royalpatrol path /royalpatrol roam /royalpatrol torches /royalpatrol perf /royalpatrol respawn /royalpatrol lights 4 /royalpatrol stop /royalpatrol start /royalpatrol remove knights royal guards"
+  },
+  {
+    "id": "tree-golems",
+    "num": "68",
+    "name": "TreeGolems · Ancient Ones",
+    "version": "2.1.0",
+    "category": "Wildlife",
+    "file": "TreeGolems.cs",
+    "author": "Meowhuh & xEvie · adapted build",
+    "status": "Experimental",
+    "description": "Meet a walking grove that can talk, kneel and offer gifts.",
+    "detail": "Use /grove test to call a grove nearby. Use /grove on for automatic encounters. To stage an encounter ahead of someone, replace STEAMID with their online player ID. Keep the matching config and carbon/data/TreeGolems voice files together. The older MaxControl bundle contains an earlier build.",
+    "features": [
+      "The walking grove",
+      "Carbon"
+    ],
+    "commands": "/grove test|/grove on|/grove off|/grove status|/grove ahead STEAMID|/grove wave|/grove kneel|/grove gift|/grove talk|/grove laugh|/grove rest|/grove wake|/grove hug|/grove tale|/grove duet|/grove clear|/treeride|/treeladder|/treewalk|/tgolem point list|treegolems.spawn|treegolems.clear",
+    "image": "",
+    "alt": "The walking grove",
+    "tag": "The walking grove",
+    "archive": "TreeGolems_2.1.0_Carbon.zip",
+    "search": " /grove test /grove on /grove off /grove status /grove ahead STEAMID /grove wave /grove kneel /grove gift /grove talk /grove laugh /grove rest /grove wake /grove hug /grove tale /grove duet /grove clear /treeride /treeladder /treewalk /tgolem point list treegolems.spawn treegolems.clear talking trees ents walking trees"
+  },
+  {
+    "id": "bramble",
+    "num": "69",
+    "name": "Bramble",
+    "version": "0.2.3",
+    "category": "Gameplay",
+    "file": "Bramble.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Test a small orchard keeper who nods to visitors.",
+    "detail": "Stand on flat, dry ground with three metres free ahead of you. Use chat or your in-game F1 console so Bramble can use your position. Full uses native height. The illustration shows the design concept.",
+    "features": [
+      "Orchard keeper concept",
+      "Carbon"
+    ],
+    "commands": "/bramble spawn|bramble spawn|/bramble status|/bramble nod|/bramble full|/bramble size 0.61|/bramble remove",
+    "image": "dec23/bramble.webp",
+    "alt": "Orchard keeper concept",
+    "tag": "Orchard keeper concept",
+    "archive": "Bramble_v0.2.3_Carbon.zip",
+    "search": " /bramble spawn bramble spawn /bramble status /bramble nod /bramble full /bramble size 0.61 /bramble remove"
+  },
+  {
+    "id": "aussie-event-manager",
+    "num": "70",
+    "name": "Aussie Event Manager",
+    "version": "0.1.0",
+    "category": "Admin",
+    "file": "AussieEventManager.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Check server performance and rotate events to isolate load.",
+    "detail": "Server console or RCON only. Start with am.check in monitor mode. Replace EventOne and EventTwo with independent plugin names. Rotation unloads plugins and switches every ten minutes. Keep map travel, housing and dependencies out of the rotation.",
+    "features": [
+      "Event rotation",
+      "Carbon"
+    ],
+    "commands": "am.check|am.rotate EventOne EventTwo|am.stop",
+    "image": "",
+    "alt": "Event rotation",
+    "tag": "Event rotation",
+    "archive": "Aussie_Event_Manager_v0.1.0_Carbon.zip",
+    "search": " am.check am.rotate EventOne EventTwo am.stop"
+  },
+  {
+    "id": "skycoil-journey",
+    "num": "71",
+    "name": "Skycoil Journey",
+    "version": "0.6.0",
+    "category": "World",
+    "file": "SkycoilJourney.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Connect the wardrobe, the coast and the orbital station on Neverending Story.",
+    "detail": "Use on Skycoil v0.6 only. First eligible beach spawns go to the wardrobe. Walk south through the clothes. Use /shore if blocked and /down to leave the station. Admin shortcuts let you check the island encounter, castle approach and summit gate.",
+    "features": [
+      "The wardrobe line",
+      "Carbon"
+    ],
+    "commands": "/shore|/down|/coiltest wardrobe|/coiltest orchard|/coiltest port|/coiltest castle|/coiltest island|/coiltest summit|/coiltest star",
+    "image": "dec23/atlas.webp",
+    "alt": "The wardrobe line",
+    "tag": "The wardrobe line",
+    "archive": "Skycoil06.zip",
+    "search": " /shore /down /coiltest wardrobe /coiltest orchard /coiltest port /coiltest castle /coiltest island /coiltest summit /coiltest star"
+  },
+  {
+    "id": "skycoil-keepers",
+    "num": "72",
+    "name": "Skycoil Keepers",
+    "version": "0.6.0",
+    "category": "World",
+    "file": "SkycoilKeepers.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Give visitors private story messages at landmarks.",
+    "detail": "Optional companion for Skycoil v0.6. Install alongside SkycoilJourney to add story cues. Travel and first-spawn handling belong to Journey. Walk into a keeper area to trigger the story.",
+    "features": [
+      "Nine keepers",
+      "Carbon"
+    ],
+    "commands": "",
+    "image": "dec23/atlas.webp",
+    "alt": "Nine keepers",
+    "tag": "Nine keepers",
+    "archive": "Skycoil06.zip",
+    "search": " "
+  },
+  {
+    "id": "nightfold",
+    "num": "73",
+    "name": "Nightfold",
+    "version": "0.1.0",
+    "category": "World",
+    "file": "Nightfold.cs",
+    "author": "Aussie Mafia",
+    "status": "Experimental",
+    "description": "Travel between nine concourses on a separate 6,000 m map.",
+    "detail": "Use Nightfold.cs with the Nightfold map. Face south at a concourse. Red leads back, blue to rail, green to the next district and amber to the roof. Use /deck to leave Starbase. Admins can visit districts 1–9. Go to rail before requesting the cart. The v02 Rim terrain is a startup test.",
+    "features": [
+      "Nine worlds",
+      "Carbon"
+    ],
+    "commands": "/fold|/deck|/nf 1|/nf 2|/nf 3|/nf 4|/nf 5|/nf 6|/nf 7|/nf 8|/nf 9|/nf rail|/nf cart",
+    "image": "dec23/nightfold.webp",
+    "alt": "Nine worlds",
+    "tag": "Nine worlds",
+    "archive": "Nightfold_6000_v0.1_Carbon.zip",
+    "search": " /fold /deck /nf 1 /nf 2 /nf 3 /nf 4 /nf 5 /nf 6 /nf 7 /nf 8 /nf 9 /nf rail /nf cart"
+  },
+  {
+    "id": "scrap-stormray",
+    "num": "74",
+    "name": "Scrap Stormray",
+    "version": "1.0.3",
+    "category": "Events",
+    "file": "ScrapStormray.cs",
+    "author": "crash · adapted build",
+    "status": "Experimental",
+    "description": "Run a flying ray encounter from the Sky panel in /max.",
+    "detail": "Hotfix 02 uses the matching CrashExtensions dependency and sound data. Check status first. Ending the current flight leaves the automatic schedule active.",
+    "features": [
+      "Stormray hotfix 02",
+      "Carbon"
+    ],
+    "commands": "stormray.status|/stormray|stormray.spawn|stormray.start|stormray.dive|stormray.despawn|stormray.territories",
+    "image": "",
+    "alt": "Stormray hotfix 02",
+    "tag": "Stormray hotfix 02",
+    "archive": "Skycoil-Stormray-Hotfix-02.zip",
+    "search": " stormray.status /stormray stormray.spawn stormray.start stormray.dive stormray.despawn stormray.territories"
+  },
+  {
+    "id": "neverending-welcome",
+    "num": "75",
+    "name": "Neverending Story Welcome",
+    "version": "2.3.0",
+    "category": "Gameplay",
+    "file": "WelcomeController.cs",
+    "author": "Amino / Shady14u · adapted build",
+    "status": "Experimental",
+    "description": "Explain the server to new arrivals with the Neverending Story welcome panel.",
+    "detail": "Use one WelcomeController build at a time. This edition replaces the Badlands panel. Check banner status after loading it. The main and editor handlers are part of the interface.",
+    "features": [
+      "Welcome panel",
+      "Carbon"
+    ],
+    "commands": "wc_banner.status|/welcomeedit|/welcomethemes",
+    "image": "dec23/banner.webp",
+    "alt": "Welcome panel",
+    "tag": "Welcome panel",
+    "archive": "WelcomeController_NeverendingStory.zip",
+    "search": " wc_banner.status /welcomeedit /welcomethemes"
   }
 ];
 window.onlyRustArchive = window.onlyRustCatalog.filter(p=>p.status!=="Tested");
@@ -1397,3 +1635,4 @@ window.pluginMedia = p => p.image
  ? '<span class="shot"><img loading="lazy" src="assets/'+p.image+'" alt="'+p.alt+'"><span>'+p.tag+'</span></span>'
  : '<span class="plate theme-'+p.category+'"><small>'+p.category+' &nbsp; / &nbsp; '+p.num+'</small><strong>'+p.tag+'</strong><small>Capture pending</small></span>';
 window.matchPlugin = (p,q) => [p.name,p.category,p.description,p.detail,p.file,p.status,p.version,p.search,p.tag].join(" ").toLowerCase().replace(/\s/g,"").includes(q.toLowerCase().replace(/\s/g,""));
+
